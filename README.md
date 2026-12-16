@@ -17,7 +17,11 @@ The revised corpus contains **125 publications**: 64 in the initial retrieval ph
 - `Supplementary_Data/anotaciones_documentales/`: source-linked annotation records.
 - `AUDITORIA_COHERENCIA.md`: arithmetic reconciliation, table checks, and limits of the decision record.
 
-Source PDFs are not redistributed in this update folder. Source paths, URLs, page counts, and SHA-256 hashes are provided for traceability. Check publisher permissions before mirroring full-text files.
+No source PDFs are distributed in this repository. The source_url field points to a DOI or a publisher-hosted source. S020 links to the arXiv preprint DOI. For S010, S028 and S056 no DOI was found in the searches, so the official CEUR paper links are provided. The DOI_Y_ENLACES_125.csv file records the link type.
+
+The repository_path, filename and historical path fields refer to the original local archive layout, not files downloadable from this repository. SHA-256 hashes and page counts describe the locally assessed PDF versions. A DOI may resolve to a different version. For excluded and duplicate records without a verified bibliographic link, source_url is blank. Local source files must be obtained and retained subject to the relevant permissions.
+
+The legacy data/ directory, if retained, is historical. The revised analytical dataset is in Supplementary_Data/.
 
 ## Coding and reviewer provenance
 
@@ -26,3 +30,7 @@ The original title/abstract screening and first-pass coding were carried out by 
 ## Scope of interpretation
 
 The initial database search is recorded as early March 2026 (exact day unavailable); the update is dated April 11, 2026. The phase counts describe retrieval phases and do not estimate annual publication trends. Validation codes refer to evidence reported in each source publication and do not imply a shared benchmark, a replicated result, or production readiness. Eleven pure secondary syntheses are distinguished from original studies for validation denominators and Q3 applicability.
+
+## Public record identifiers
+
+Public record IDs use S for included publications, X for full-text exclusions and D for duplicate copies. D004 and D005 refer to screening-stage duplicates. Local archive filenames are not displayed in the manuscript.

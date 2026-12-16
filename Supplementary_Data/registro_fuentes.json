@@ -8,7 +8,8 @@
     "study_id": "S044",
     "reason": "Human-in-the-loop GPT-3 fine-tuning uses 60 developer-authored Metavoidal rooms, specified prompts and staged generation metrics.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/101.pdf"
+    "source_url": "https://doi.org/10.1109/cog57401.2023.10333197",
+    "public_record_id": "S044"
   },
   {
     "source_key": "P1_104",
@@ -21,7 +22,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/104.pdf"
+    "source_url": "",
+    "public_record_id": "X001"
   },
   {
     "source_key": "P1_105",
@@ -32,7 +34,8 @@
     "study_id": "S045",
     "reason": "Genetic search uses explicit multi-criteria layout fitness and constraints; resulting 10-by-10 scene grids are analyzed.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/105.pdf"
+    "source_url": "https://doi.org/10.3390/app12020772",
+    "public_record_id": "S045"
   },
   {
     "source_key": "P1_111",
@@ -43,7 +46,8 @@
     "study_id": "S047",
     "reason": "EvoMBT generates tests from EFSM models; five search algorithms, three models, coverage and fault detection are assessed; artifacts are explicitly public.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/111.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-030-88106-1_5",
+    "public_record_id": "S047"
   },
   {
     "source_key": "P1_120",
@@ -54,7 +58,8 @@
     "study_id": "S049",
     "reason": "Recipe-based synthesis and interactive evolution in Unity are tested with five experts; own Squeezer implementation is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/120.pdf"
+    "source_url": "https://doi.org/10.1145/3472538.3472575",
+    "public_record_id": "S049"
   },
   {
     "source_key": "P1_121",
@@ -65,7 +70,8 @@
     "study_id": "S050",
     "reason": "Autoregressive GFlowNets are trained across sizes and compared with controllable RL generation using explicit diversity/playability/controllability measures.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/121.pdf"
+    "source_url": "https://doi.org/10.1016/j.aej.2023.04.019",
+    "public_record_id": "S050"
   },
   {
     "source_key": "P1_123",
@@ -76,7 +82,8 @@
     "study_id": "S051",
     "reason": "Narrative graphs and MAP-Elites are demonstrated through four simulated design experiments; a future user study is not counted as completed.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/123.pdf"
+    "source_url": "https://doi.org/10.1145/3555858.3555929",
+    "public_record_id": "S051"
   },
   {
     "source_key": "P1_124",
@@ -89,7 +96,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/124.pdf"
+    "source_url": "",
+    "public_record_id": "X002"
   },
   {
     "source_key": "P1_125",
@@ -100,7 +108,8 @@
     "study_id": "S052",
     "reason": "Shooter-level design assistant combines surrogate predictions and alternative suggestions; 16 game developers evaluate usability and explainability.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/125.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2021.3068360",
+    "public_record_id": "S052"
   },
   {
     "source_key": "P1_126",
@@ -111,7 +120,8 @@
     "study_id": "S053",
     "reason": "Narrative GAN review discusses architectures, assets and challenges; results of cited generators are not original validation of this publication.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/126.pdf"
+    "source_url": "https://doi.org/10.1109/acroset62108.2024.10743943",
+    "public_record_id": "S053"
   },
   {
     "source_key": "P1_127",
@@ -124,7 +134,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/127.pdf"
+    "source_url": "",
+    "public_record_id": "X003"
   },
   {
     "source_key": "P1_13",
@@ -135,7 +146,8 @@
     "study_id": "S002",
     "reason": "Three industry game designers completed design tasks and individual interviews; explicit professional perspective but limited sample and resources.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/13.pdf"
+    "source_url": "https://doi.org/10.55549/epstem.1406194",
+    "public_record_id": "S002"
   },
   {
     "source_key": "P1_130",
@@ -146,7 +158,8 @@
     "study_id": "S054",
     "reason": "Diffusion and CLIP-conditioned scene stylization explicitly targets video-game content; quantitative temporal/content assessments and a new own dataset/repository are described.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/130.pdf"
+    "source_url": "https://doi.org/10.3390/electronics13173462",
+    "public_record_id": "S054"
   },
   {
     "source_key": "P1_131",
@@ -159,7 +172,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/131.pdf"
+    "source_url": "",
+    "public_record_id": "X004"
   },
   {
     "source_key": "P1_133",
@@ -172,7 +186,8 @@
     "exclusion_codes": [
       "E3"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/133.pdf"
+    "source_url": "",
+    "public_record_id": "X005"
   },
   {
     "source_key": "P1_134",
@@ -185,7 +200,8 @@
     "exclusion_codes": [
       "E3"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/134.pdf"
+    "source_url": "",
+    "public_record_id": "X006"
   },
   {
     "source_key": "P1_135",
@@ -196,7 +212,8 @@
     "study_id": "S055",
     "reason": "Snakebird mixed-initiative puzzle editor is studied with exhaustive-search assistance on versus off; generated levels and design processes are compared.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/135.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v17i1.18886",
+    "public_record_id": "S055"
   },
   {
     "source_key": "P1_137",
@@ -207,7 +224,8 @@
     "study_id": "S056",
     "reason": "Horror-feature hierarchy guides annotated tilemaps; five pathfinding-agent types score generated content.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/137.pdf"
+    "source_url": "https://ceur-ws.org/Vol-3217/#paper13",
+    "public_record_id": "S056"
   },
   {
     "source_key": "P1_139",
@@ -218,7 +236,8 @@
     "study_id": "S058",
     "reason": "EDD objective generator uses dungeon quality and distributions; experimental scenarios demonstrate behavior while a user study remains future work.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/139.pdf"
+    "source_url": "https://doi.org/10.1145/3383668.3419890",
+    "public_record_id": "S058"
   },
   {
     "source_key": "P1_141",
@@ -229,7 +248,8 @@
     "study_id": "S059",
     "reason": "Clustering design traces in EDD uses train/test splits and clustering-quality metrics, including adjusted Rand comparisons.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/141.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2022.3143800",
+    "public_record_id": "S059"
   },
   {
     "source_key": "P1_143",
@@ -242,7 +262,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/143.pdf"
+    "source_url": "",
+    "public_record_id": "X007"
   },
   {
     "source_key": "P1_144",
@@ -253,7 +274,8 @@
     "study_id": "S060",
     "reason": "Behavior-tree authoring integrates GPT-3.5 dialogue/actions; a 16-participant pilot evaluates a narrative-game prototype, not an independent baseline study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/144.pdf"
+    "source_url": "https://doi.org/10.1145/3649921.3656975",
+    "public_record_id": "S060"
   },
   {
     "source_key": "P1_145",
@@ -266,7 +288,8 @@
     "exclusion_codes": [
       "E5"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/145.pdf"
+    "source_url": "",
+    "public_record_id": "X008"
   },
   {
     "source_key": "P1_146",
@@ -277,7 +300,8 @@
     "study_id": "S061",
     "reason": "Industry-informed principles address designer control, creative feedback and asset pipelines; this position paper does not execute a new validation study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/146.pdf"
+    "source_url": "https://doi.org/10.1145/3402942.3402946",
+    "public_record_id": "S061"
   },
   {
     "source_key": "P1_147",
@@ -288,7 +312,8 @@
     "study_id": "S062",
     "reason": "Specifies planned SPHINX adaptations and design implications; proposed extensions are not counted as an evaluated generator.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/147.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-031-47658-7_13",
+    "public_record_id": "S062"
   },
   {
     "source_key": "P1_148",
@@ -301,7 +326,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/148.pdf"
+    "source_url": "",
+    "public_record_id": "X009"
   },
   {
     "source_key": "P1_15",
@@ -312,7 +338,8 @@
     "study_id": "S003",
     "reason": "CNN surrogate predicts shooter gameplay outcomes and guides search over level and character-class parameters; datasets, architecture and experiments are described.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/15.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2019.2931044",
+    "public_record_id": "S003"
   },
   {
     "source_key": "P1_150",
@@ -326,7 +353,8 @@
       "E2",
       "E6"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/150.pdf"
+    "source_url": "",
+    "public_record_id": "X010"
   },
   {
     "source_key": "P1_151",
@@ -337,7 +365,8 @@
     "study_id": "S063",
     "reason": "UNet diffusion generation is compared with MarioGPT using edit distance, coverage and agent-tested playability.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/151.pdf"
+    "source_url": "https://doi.org/10.23919/mva57639.2023.10215856",
+    "public_record_id": "S063"
   },
   {
     "source_key": "P1_152",
@@ -348,7 +377,8 @@
     "study_id": "S064",
     "reason": "Implemented multimedia-analysis and transformation architecture explicitly supports VR game designers and architects; workflow demonstrations do not establish an independent validation protocol.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/152.pdf"
+    "source_url": "https://doi.org/10.1109/jsyst.2022.3217655",
+    "public_record_id": "S064"
   },
   {
     "source_key": "P1_158",
@@ -361,7 +391,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/158.pdf"
+    "source_url": "",
+    "public_record_id": "X011"
   },
   {
     "source_key": "P1_23",
@@ -372,7 +403,8 @@
     "study_id": "S004",
     "reason": "TALEFORGE learns synset associations from caption data and illustrates interactive narrative-world authoring; the examples do not establish a formal user study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/23.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-030-92300-6_2",
+    "public_record_id": "S004"
   },
   {
     "source_key": "P1_24",
@@ -383,7 +415,8 @@
     "study_id": "S005",
     "reason": "Conceptual dimensions of human agency explicitly cover mixed-initiative game design; customization application is proposed rather than validated.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/24.pdf"
+    "source_url": "https://doi.org/10.1145/3613905.3650929",
+    "public_record_id": "S005"
   },
   {
     "source_key": "P1_26",
@@ -394,7 +427,8 @@
     "study_id": "S006",
     "reason": "Image-based scene reconstruction integrated into a graphics suite; user study reports usability and spatial/emotional outcomes.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/26.pdf"
+    "source_url": "https://doi.org/10.5220/0008951301130124",
+    "public_record_id": "S006"
   },
   {
     "source_key": "P1_27",
@@ -405,7 +439,8 @@
     "study_id": "S007",
     "reason": "Level evolver and recommendation system evaluated in a documented 76-participant user study and analysis of generated levels.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/27.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2022.3223527",
+    "public_record_id": "S007"
   },
   {
     "source_key": "P1_28",
@@ -416,7 +451,8 @@
     "study_id": "S008",
     "reason": "Unity learning agents and a neural surrogate estimate skill-dependent win probabilities; the paper links its own implementation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/28.pdf"
+    "source_url": "https://doi.org/10.5220/0010914200003116",
+    "public_record_id": "S008"
   },
   {
     "source_key": "P1_29",
@@ -427,7 +463,8 @@
     "study_id": "S009",
     "reason": "Evolutionary Unity biome editor; double-blind evaluation with 28 game developers compares standard and reversed fitness-function assistance; own repository is identified.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/29.pdf"
+    "source_url": "https://doi.org/10.3390/app13148070",
+    "public_record_id": "S009"
   },
   {
     "source_key": "P1_3",
@@ -438,7 +475,8 @@
     "study_id": "S001",
     "reason": "Narrative review of terrain-generation methods and engines; does not execute a new tool-validation experiment.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/3.pdf"
+    "source_url": "https://doi.org/10.1155/2022/5629645",
+    "public_record_id": "S001"
   },
   {
     "source_key": "P1_30",
@@ -449,7 +487,8 @@
     "study_id": "S010",
     "reason": "ASP-based mixed-initiative generator exposes rules and map editing; illustrated design-pattern assessment, with usability studies left to future work.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/30.pdf"
+    "source_url": "https://ceur-ws.org/Vol-3217/#paper18",
+    "public_record_id": "S010"
   },
   {
     "source_key": "P1_34",
@@ -460,7 +499,8 @@
     "study_id": "S011",
     "reason": "Learns game representations from gameplay video and compares generated games with human and algorithmic baselines in a human-subject study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/34.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2021.3060005",
+    "public_record_id": "S011"
   },
   {
     "source_key": "P1_36",
@@ -471,7 +511,8 @@
     "study_id": "S012",
     "reason": "BEAMS generator maps designer-authored curves to obstacles; player-experience evaluation is explicitly future work, not a GAN evaluation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/36.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v17i1.18918",
+    "public_record_id": "S012"
   },
   {
     "source_key": "P1_38",
@@ -482,7 +523,8 @@
     "study_id": "S013",
     "reason": "Position and visual-language proposal for generator blueprints and debugging; no completed evaluation protocol is reported.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/38.pdf"
+    "source_url": "https://doi.org/10.1145/3555858.3564252",
+    "public_record_id": "S013"
   },
   {
     "source_key": "P1_39",
@@ -493,7 +535,8 @@
     "study_id": "S014",
     "reason": "ChatGPT-4 world-building workflows compare top-down and bottom-up strategies using rating criteria; appendices are linked in the author's repository.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/39.pdf"
+    "source_url": "https://doi.org/10.1115/detc2024-143923",
+    "public_record_id": "S014"
   },
   {
     "source_key": "P1_40",
@@ -506,7 +549,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/40.pdf"
+    "source_url": "",
+    "public_record_id": "X012"
   },
   {
     "source_key": "P1_45",
@@ -519,7 +563,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/45.pdf"
+    "source_url": "",
+    "public_record_id": "X013"
   },
   {
     "source_key": "P1_50",
@@ -530,7 +575,8 @@
     "study_id": "S019",
     "reason": "Eleven game designers use level-design agents in active and inactive conditions; eye tracking, observations and interviews triangulate outcomes.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/50.pdf"
+    "source_url": "https://doi.org/10.1145/3531009",
+    "public_record_id": "S019"
   },
   {
     "source_key": "P1_51",
@@ -541,7 +587,8 @@
     "study_id": "S020",
     "reason": "Generative Shift compares changes caused by alternative Minecraft settlement pipelines; analysis software and measures are described.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/51.pdf"
+    "source_url": "https://doi.org/10.48550/arXiv.2309.05371",
+    "public_record_id": "S020"
   },
   {
     "source_key": "P1_54",
@@ -552,7 +599,8 @@
     "study_id": "S021",
     "reason": "Gameplay path extraction, LSTM generation and Markov level construction are compared with an existing PCGML approach; own reference code is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/54.pdf"
+    "source_url": "https://doi.org/10.1145/3472538.3472602",
+    "public_record_id": "S021"
   },
   {
     "source_key": "P1_55",
@@ -563,7 +611,8 @@
     "study_id": "S022",
     "reason": "Evolutionary placement algorithm explicitly addresses educational-game development cost; fitness criteria and generated distributions are evaluated, rather than only learning outcomes.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/55.pdf"
+    "source_url": "https://doi.org/10.1109/3ict51146.2020.9311976",
+    "public_record_id": "S022"
   },
   {
     "source_key": "P1_63",
@@ -574,7 +623,8 @@
     "study_id": "S029",
     "reason": "SPHINX is integrated into a four-area adventure game and a small online user study; technical demonstration and limited player feedback are distinguished.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/63.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-030-62516-0_30",
+    "public_record_id": "S029"
   },
   {
     "source_key": "P1_66",
@@ -585,7 +635,8 @@
     "study_id": "S030",
     "reason": "Qualitative accounts by competition participants, judges and organizers; this publication preserves expert feedback rather than reporting a new controlled benchmark.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/66.pdf"
+    "source_url": "https://doi.org/10.1145/3555858.3555940",
+    "public_record_id": "S030"
   },
   {
     "source_key": "P1_67",
@@ -598,7 +649,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/67.pdf"
+    "source_url": "",
+    "public_record_id": "X014"
   },
   {
     "source_key": "P1_69",
@@ -609,7 +661,8 @@
     "study_id": "S031",
     "reason": "Quality-diversity dungeon generation is evaluated over feature combinations and evolution settings; the EDD implementation is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/69.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2020.3046133",
+    "public_record_id": "S031"
   },
   {
     "source_key": "P1_71",
@@ -620,7 +673,8 @@
     "study_id": "S033",
     "reason": "Generative structure and texture models are combined with interactive evolution; online user-study tasks and own code are reported.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/71.pdf"
+    "source_url": "https://doi.org/10.1145/3582437.3587208",
+    "public_record_id": "S033"
   },
   {
     "source_key": "P1_73",
@@ -631,7 +685,8 @@
     "study_id": "S034",
     "reason": "Working WFC library and editor describe practical extensions and examples; no formal participant or baseline-evaluation protocol is claimed.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/73.pdf"
+    "source_url": "https://doi.org/10.1145/3472538.3472605",
+    "public_record_id": "S034"
   },
   {
     "source_key": "P1_75",
@@ -644,7 +699,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/75.pdf"
+    "source_url": "",
+    "public_record_id": "X015"
   },
   {
     "source_key": "P1_77",
@@ -655,7 +711,8 @@
     "study_id": "S035",
     "reason": "PCGRL is evaluated on Minecraft generation and controllability tasks; authors link their control-pcgrl implementation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/77.pdf"
+    "source_url": "https://doi.org/10.1145/3555858.3563273",
+    "public_record_id": "S035"
   },
   {
     "source_key": "P1_78",
@@ -666,7 +723,8 @@
     "study_id": "S036",
     "reason": "Cultural algorithms alter content of an existing VR educational system; pathfinding and survival outcomes compare algorithms and parameter settings.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/78.pdf"
+    "source_url": "https://doi.org/10.1109/transai54797.2022.00026",
+    "public_record_id": "S036"
   },
   {
     "source_key": "P1_79",
@@ -677,7 +735,8 @@
     "study_id": "S037",
     "reason": "Modular Unity editor developed with independent studios; developers complete specified dungeon-building tasks and usability evaluation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/79.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v19i1.27535",
+    "public_record_id": "S037"
   },
   {
     "source_key": "P1_80",
@@ -688,7 +747,8 @@
     "study_id": "S038",
     "reason": "GPT model and training-data-size experiments use explicit Sokoban playability, novelty and controllability measures.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/80.pdf"
+    "source_url": "https://doi.org/10.1145/3582437.3587211",
+    "public_record_id": "S038"
   },
   {
     "source_key": "P1_81",
@@ -701,7 +761,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/81.pdf"
+    "source_url": "",
+    "public_record_id": "X016"
   },
   {
     "source_key": "P1_84",
@@ -712,7 +773,8 @@
     "study_id": "S039",
     "reason": "Neural level upscaling is embedded in a multi-resolution editor; technical tests and a preliminary study with three designers are distinguished.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/84.pdf"
+    "source_url": "https://doi.org/10.1145/3582437.3587206",
+    "public_record_id": "S039"
   },
   {
     "source_key": "P1_86",
@@ -723,7 +785,8 @@
     "study_id": "S040",
     "reason": "History navigation, editing and tile-weight controls are evaluated with 45 creative users; the own open-source prototype is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/86.pdf"
+    "source_url": "https://doi.org/10.1145/3555858.3563266",
+    "public_record_id": "S040"
   },
   {
     "source_key": "P1_89",
@@ -734,7 +797,8 @@
     "study_id": "S041",
     "reason": "ML-based scene synthesis and Unity editing are tested with 36 volunteers against human-crafted scenes and demonstrated in a campus project; own repository is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/89.pdf"
+    "source_url": "https://doi.org/10.1109/cog57401.2023.10333189",
+    "public_record_id": "S041"
   },
   {
     "source_key": "P1_91",
@@ -747,7 +811,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/91.pdf"
+    "source_url": "",
+    "public_record_id": "X017"
   },
   {
     "source_key": "P1_96",
@@ -758,7 +823,8 @@
     "study_id": "S042",
     "reason": "Unity prefab families are analyzed through phylogenetic inference; four game projects have reported size and execution-time data, and own source/video are available.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/96.pdf"
+    "source_url": "https://doi.org/10.1145/3646548.3676604",
+    "public_record_id": "S042"
   },
   {
     "source_key": "P1_97",
@@ -769,7 +835,8 @@
     "study_id": "S043",
     "reason": "Pix2Pix-derived sprite generation uses multiple datasets and architectural/data-augmentation comparisons; editor is preliminary, so no user study is inferred.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/97.pdf"
+    "source_url": "https://doi.org/10.1016/j.gmod.2024.101213",
+    "public_record_id": "S043"
   },
   {
     "source_key": "P2_280",
@@ -780,7 +847,8 @@
     "study_id": "S085",
     "reason": "Transformer cheat detection uses a held-out CS2CD dataset with training/validation/test separation and multiple seeds; the authors release the dataset. No alternative-model baseline is inferred from the phrase robust baseline.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/280.pdf"
+    "source_url": "https://doi.org/10.1109/cog64752.2025.11114092",
+    "public_record_id": "S085"
   },
   {
     "source_key": "P2_281",
@@ -793,7 +861,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/281.pdf"
+    "source_url": "",
+    "public_record_id": "X032"
   },
   {
     "source_key": "P2_313",
@@ -804,7 +873,8 @@
     "study_id": "S099",
     "reason": "Single-developer Godot game-jam case documents use of multiple generative assistants; developer impressions are not a controlled user or benchmark study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/313.pdf"
+    "source_url": "https://doi.org/10.1109/cvprw67362.2025.00066",
+    "public_record_id": "S099"
   },
   {
     "source_key": "P2_3706598.3713162",
@@ -815,7 +885,8 @@
     "study_id": "S106",
     "reason": "AI simulation, visual analytics and community input study progression balancing across twelve classes in Baldur's Gate 3.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3713162.pdf"
+    "source_url": "https://doi.org/10.1145/3706598.3713162",
+    "public_record_id": "S106"
   },
   {
     "source_key": "P2_3706598.3713576",
@@ -826,7 +897,8 @@
     "study_id": "S107",
     "reason": "Twenty participants compare onboarding experiences in documented interviews; outputs are design implications for AI-supported onboarding rather than a new learning model.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3713576.pdf"
+    "source_url": "https://doi.org/10.1145/3706598.3713576",
+    "public_record_id": "S107"
   },
   {
     "source_key": "P2_3706598.3714036",
@@ -839,7 +911,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3714036.pdf"
+    "source_url": "",
+    "public_record_id": "X018"
   },
   {
     "source_key": "P2_3706598.3714312",
@@ -850,7 +923,8 @@
     "study_id": "S109",
     "reason": "VR scene-authoring system integrates radiance fields and generative editing; an empirical study assesses control preferences and latency experience, not automatic production readiness.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3714312.pdf"
+    "source_url": "https://doi.org/10.1145/3706598.3714312",
+    "public_record_id": "S109"
   },
   {
     "source_key": "P2_3743049.3743070",
@@ -861,7 +935,8 @@
     "study_id": "S115",
     "reason": "Custom game collects telemetry, biometric and personality data; cluster validity is analyzed with ANOVA and feature relevance with random forests.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3743049.3743070.pdf"
+    "source_url": "https://doi.org/10.1145/3743049.3743070",
+    "public_record_id": "S115"
   },
   {
     "source_key": "P2_3744736.3749354",
@@ -872,7 +947,8 @@
     "study_id": "S116",
     "reason": "Work-in-progress telemetry-based griefing detector uses PUBG behavioral anomalies; limited reporting does not justify an original comparative-baseline code.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3744736.3749354.pdf"
+    "source_url": "https://doi.org/10.1145/3744736.3749354",
+    "public_record_id": "S116"
   },
   {
     "source_key": "P2_3745812.3745844",
@@ -885,7 +961,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3745812.3745844.pdf"
+    "source_url": "",
+    "public_record_id": "X019"
   },
   {
     "source_key": "P2_3749012.3749054",
@@ -896,7 +973,8 @@
     "study_id": "S118",
     "reason": "Adaptive conversational NPCs are implemented in a 3D RPG; seven students complete gameplay and Godspeed/GEQ instruments in an exploratory study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3749012.3749054.pdf"
+    "source_url": "https://doi.org/10.1145/3749012.3749054",
+    "public_record_id": "S118"
   },
   {
     "source_key": "P2_3757746",
@@ -909,7 +987,8 @@
     "exclusion_codes": [
       "E1"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3757746.pdf"
+    "source_url": "",
+    "public_record_id": "X033"
   },
   {
     "source_key": "P2_3770445.3770463",
@@ -920,7 +999,8 @@
     "study_id": "S120",
     "reason": "Chuling combines multimodal input, generated visuals and LLM feedback; fifty participants compare AI and non-AI interaction conditions.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3770445.3770463.pdf"
+    "source_url": "https://doi.org/10.1145/3770445.3770463",
+    "public_record_id": "S120"
   },
   {
     "source_key": "P2_A_Systematic_Review_of_Generative_AI_on_Game_Character_Creation_Applications_Challenges_and_Future_Trends",
@@ -931,7 +1011,8 @@
     "study_id": "S125",
     "reason": "Review of 72 studies documents PRISMA selection and researcher involvement; cited character-generation tests are not original technical validation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/A_Systematic_Review_of_Generative_AI_on_Game_Character_Creation_Applications_Challenges_and_Future_Trends.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2025.3564869",
+    "public_record_id": "S125"
   },
   {
     "source_key": "P2__162",
@@ -942,7 +1023,8 @@
     "study_id": "S065",
     "reason": "Unreal/MetaHuman speech-animation method uses phonetic features and an ensemble model, with participant ratings and motion-capture/audio-driven comparators.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_162.pdf"
+    "source_url": "https://doi.org/10.1109/ccet66260.2025.11199531",
+    "public_record_id": "S065"
   },
   {
     "source_key": "P2__169",
@@ -953,7 +1035,8 @@
     "study_id": "S066",
     "reason": "Cross-game supervised/semi-supervised visual-bug detection compares baselines and backbones and reports component ablations and paired statistical tests.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_169.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v21i1.36820",
+    "public_record_id": "S066"
   },
   {
     "source_key": "P2__170",
@@ -964,7 +1047,8 @@
     "study_id": "S067",
     "reason": "FighterDDA traces compare three director strategies; clustering and expressive-range visualizations assess designer goals, with own code linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_170.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v21i1.36835",
+    "public_record_id": "S067"
   },
   {
     "source_key": "P2__171",
@@ -975,7 +1059,8 @@
     "study_id": "S068",
     "reason": "Doctoral research agenda summarizes the author's previous synthesis experiments; those experiments are not counted as a new independent validation in this report.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_171.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v21i1.36849",
+    "public_record_id": "S068"
   },
   {
     "source_key": "P2__172",
@@ -986,7 +1071,8 @@
     "study_id": "S069",
     "reason": "BTreeGenAIAgent integrates LLM-assisted behavior-tree creation, post-processing and reflection; method experiments and game-project examples are reported with own code.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_172.pdf"
+    "source_url": "https://doi.org/10.1145/3696630.3728553",
+    "public_record_id": "S069"
   },
   {
     "source_key": "P2__173",
@@ -997,7 +1083,8 @@
     "study_id": "S070",
     "reason": "Generative graphic-design workflow includes prompts, seeds, interviews and questionnaires; its method and user evaluation belong to one publication despite two PDF copies.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_173.pdf"
+    "source_url": "https://doi.org/10.1145/3708036.3708042",
+    "public_record_id": "S070"
   },
   {
     "source_key": "P2__191",
@@ -1008,7 +1095,8 @@
     "study_id": "S072",
     "reason": "Unity minimum viable prototype supports adaptive NPC personality/dialogue, with in-game tracking and post-game surveys.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_191.pdf"
+    "source_url": "https://doi.org/10.1109/icvars66454.2025.11198669",
+    "public_record_id": "S072"
   },
   {
     "source_key": "P2__197",
@@ -1019,7 +1107,8 @@
     "study_id": "S073",
     "reason": "Configurable biome and asset-generation pipeline reports generation performance for racing-game surroundings; a comparative usability study remains future work.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_197.pdf"
+    "source_url": "https://doi.org/10.1109/cog64752.2025.11114175",
+    "public_record_id": "S073"
   },
   {
     "source_key": "P2__198",
@@ -1030,7 +1119,8 @@
     "study_id": "S074",
     "reason": "AdvTest uses constraint-guided adversarial training and compares failure-scenario and battle-pattern diversity with testing baselines.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_198.pdf"
+    "source_url": "https://doi.org/10.1109/tse.2024.3491193",
+    "public_record_id": "S074"
   },
   {
     "source_key": "P2__208",
@@ -1041,7 +1131,8 @@
     "study_id": "S075",
     "reason": "Hostage-negotiation prototype uses LLM dialogue state tracking with goal milestones; original qualitative gameplay and quantitative state-tracking evaluation are described.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_208.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2024.3515807",
+    "public_record_id": "S075"
   },
   {
     "source_key": "P2__223",
@@ -1052,7 +1143,8 @@
     "study_id": "S076",
     "reason": "Unity ML-Agents implementation and learning curves illustrate NPC adaptation; reporting is insufficient for a distinct baseline or participant-evaluation claim.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_223.pdf"
+    "source_url": "https://doi.org/10.1109/autocom64127.2025.10956320",
+    "public_record_id": "S076"
   },
   {
     "source_key": "P2__228",
@@ -1063,7 +1155,8 @@
     "study_id": "S077",
     "reason": "Conditional DCGAN and CMA latent exploration generate Super Mario Bros 2 levels, with reported playability results.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_228.pdf"
+    "source_url": "https://doi.org/10.1109/ginotech63460.2025.11076961",
+    "public_record_id": "S077"
   },
   {
     "source_key": "P2__231",
@@ -1074,7 +1167,8 @@
     "study_id": "S078",
     "reason": "Radial room-placement algorithm is demonstrated under configurable ring layouts and reported generation measurements; experimental reporting is limited.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_231.pdf"
+    "source_url": "https://doi.org/10.1109/iccmc65190.2025.11140898",
+    "public_record_id": "S078"
   },
   {
     "source_key": "P2__236",
@@ -1085,7 +1179,8 @@
     "study_id": "S079",
     "reason": "Review separates playability, variability, topology and user-study evidence from prior GAN papers; no new generator validation is executed.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_236.pdf"
+    "source_url": "https://doi.org/10.1007/s11042-025-20612-9",
+    "public_record_id": "S079"
   },
   {
     "source_key": "P2__241",
@@ -1096,7 +1191,8 @@
     "study_id": "S080",
     "reason": "DCGAN, Pix2Pix and StyleGAN are compared on Human3.6M under stated hyperparameters with FID, IS and MSE metrics.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_241.pdf"
+    "source_url": "https://doi.org/10.1007/s44163-025-00501-8",
+    "public_record_id": "S080"
   },
   {
     "source_key": "P2__242",
@@ -1107,7 +1203,8 @@
     "study_id": "S081",
     "reason": "Iterative LLM generation uses compiler feedback and BFS playtesting; LLM variants, context lengths and compile/solution rates are compared.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_242.pdf"
+    "source_url": "https://doi.org/10.1109/cog64752.2025.11114269",
+    "public_record_id": "S081"
   },
   {
     "source_key": "P2__248",
@@ -1118,7 +1215,8 @@
     "study_id": "S082",
     "reason": "SRR compares reasoning and model-switching methods in Pokémon and includes an exploratory new-player guidance study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_248.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2025.3630322",
+    "public_record_id": "S082"
   },
   {
     "source_key": "P2__279",
@@ -1129,7 +1227,8 @@
     "study_id": "S084",
     "reason": "FSM-to-BT conversion and structural-complexity measures assess Super Mario enemy models against designer-intended difficulty.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_279.pdf"
+    "source_url": "https://doi.org/10.1109/gem66882.2025.11155666",
+    "public_record_id": "S084"
   },
   {
     "source_key": "P2__296",
@@ -1140,7 +1239,8 @@
     "study_id": "S091",
     "reason": "Personalized MCTS tutorial generation compares generators and includes an 88-participant Match-3 study; own implementation is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_296.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2025.3596055",
+    "public_record_id": "S091"
   },
   {
     "source_key": "P2__304",
@@ -1151,7 +1251,8 @@
     "study_id": "S096",
     "reason": "Unity dual-camera perception combines visibility rules and gradual detection, with tests against traditional methods and processor-load measurements.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_304.pdf"
+    "source_url": "https://doi.org/10.3103/s0005105525700931",
+    "public_record_id": "S096"
   },
   {
     "source_key": "P2__326",
@@ -1162,7 +1263,8 @@
     "study_id": "S100",
     "reason": "PDDL regression-test generation integrates with Unity and Unreal editors and captures logs and video; demonstration is not treated as a formal benchmark.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_326.pdf"
+    "source_url": "https://doi.org/10.24963/ijcai.2025/1250",
+    "public_record_id": "S100"
   },
   {
     "source_key": "P2__332",
@@ -1173,7 +1275,8 @@
     "study_id": "S102",
     "reason": "Facial-emotion model is developed for automated playtesting; reported model evaluation is distinct from an industrial productivity trial.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_332.pdf"
+    "source_url": "https://doi.org/10.5220/0013439400003929",
+    "public_record_id": "S102"
   },
   {
     "source_key": "P2__334",
@@ -1184,7 +1287,8 @@
     "study_id": "S103",
     "reason": "Original paper reports multi-character simulation and a six-week 180-participant comparison with rule-based and ML narrative conditions; claims are coded as reported, not independently replicated.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_334.pdf"
+    "source_url": "https://doi.org/10.59429/esp.v10i7.3866",
+    "public_record_id": "S103"
   },
   {
     "source_key": "P2__3695992",
@@ -1195,7 +1299,8 @@
     "study_id": "S104",
     "reason": "HASTE identifies video stuttering; quantitative experiments and developer interviews assess utility, with evaluations and comparison conditions in the source.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3695992.pdf"
+    "source_url": "https://doi.org/10.1145/3695992",
+    "public_record_id": "S104"
   },
   {
     "source_key": "P2__3705013",
@@ -1206,7 +1311,8 @@
     "study_id": "S105",
     "reason": "Automated difficulty profiles are compared with player-derived curves and statistical tests; own complete code is identified.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3705013.pdf"
+    "source_url": "https://doi.org/10.1145/3705013",
+    "public_record_id": "S105"
   },
   {
     "source_key": "P2__3706598.3714233",
@@ -1217,7 +1323,8 @@
     "study_id": "S108",
     "reason": "Unreal assistant decomposes prompts into code and asset-generation tasks; user study documents interaction, successful output and failure/latency limitations.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3706598.3714233.pdf"
+    "source_url": "https://doi.org/10.1145/3706598.3714233",
+    "public_record_id": "S108"
   },
   {
     "source_key": "P2__3708036.3708042",
@@ -1228,7 +1335,8 @@
     "study_id": null,
     "reason": "Duplicate of P2__173",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3708036.3708042.pdf"
+    "source_url": "",
+    "public_record_id": "D001"
   },
   {
     "source_key": "P2__3709347.3743837",
@@ -1239,7 +1347,8 @@
     "study_id": "S110",
     "reason": "Mixed contribution combines a thirteen-challenge survey with its own empirical human/bot discrimination study; only the own empirical component receives validation codes.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3709347.3743837.pdf"
+    "source_url": "https://doi.org/10.65109/mdlb1176",
+    "public_record_id": "S110"
   },
   {
     "source_key": "P2__3719236.3719240",
@@ -1250,7 +1359,8 @@
     "study_id": "S111",
     "reason": "GPT-3.5 generates three text-game prototypes; senior anthropologists playtest and refine them, and own source is linked.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3719236.3719240.pdf"
+    "source_url": "https://doi.org/10.1145/3719236.3719240",
+    "public_record_id": "S111"
   },
   {
     "source_key": "P2__3723498.3723796",
@@ -1261,7 +1371,8 @@
     "study_id": "S112",
     "reason": "Markov-chain generation and post-processing create Celeste rooms; playability/interestingness are tested and twelve players rate selected rooms.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723796.pdf"
+    "source_url": "https://doi.org/10.1145/3723498.3723796",
+    "public_record_id": "S112"
   },
   {
     "source_key": "P2__3723498.3723806",
@@ -1272,7 +1383,8 @@
     "study_id": "S113",
     "reason": "Social-practice simulation grounds LLM conversations in game state; detailed design demonstration is separated from a formal user or benchmark protocol.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723806.pdf"
+    "source_url": "https://doi.org/10.1145/3723498.3723806",
+    "public_record_id": "S113"
   },
   {
     "source_key": "P2__3723498.3723840",
@@ -1283,7 +1395,8 @@
     "study_id": "S114",
     "reason": "LLMs produce a level-description language followed by facility-layout optimization; constraint checks and agent simulations use a 10,000-configuration dataset.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723840.pdf"
+    "source_url": "https://doi.org/10.1145/3723498.3723840",
+    "public_record_id": "S114"
   },
   {
     "source_key": "P2__3748612",
@@ -1294,7 +1407,8 @@
     "study_id": "S117",
     "reason": "Character-making prototype integrates generative visual and narrative content; documented user-study tasks investigate modding workflow and perceived agency.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3748612.pdf"
+    "source_url": "https://doi.org/10.1145/3748612",
+    "public_record_id": "S117"
   },
   {
     "source_key": "P2__3759914",
@@ -1305,7 +1419,8 @@
     "study_id": "S119",
     "reason": "Mixed tutorial introduces the MI-CCy Quantifier and illustrates it on nine frameworks; independent user validation of the quantifier is not established.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3759914.pdf"
+    "source_url": "https://doi.org/10.1145/3759914",
+    "public_record_id": "S119"
   },
   {
     "source_key": "P2__3772726.3772850",
@@ -1316,7 +1431,8 @@
     "study_id": "S121",
     "reason": "Deep-learning art-remaking pipeline illustrates asset and topology processing; evaluation reporting is partial, so no baseline comparison is inferred.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3772726.3772850.pdf"
+    "source_url": "https://doi.org/10.1145/3772726.3772850",
+    "public_record_id": "S121"
   },
   {
     "source_key": "P2__3773365.3773548",
@@ -1327,7 +1443,8 @@
     "study_id": "S122",
     "reason": "Narrative synthesis and proposed strategic solutions do not execute a new tool-validation protocol; Q3 technical applicability is NA.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3773365.3773548.pdf"
+    "source_url": "https://doi.org/10.1145/3773365.3773548",
+    "public_record_id": "S122"
   },
   {
     "source_key": "P2__3777730.3777806",
@@ -1338,7 +1455,8 @@
     "study_id": "S123",
     "reason": "Conceptual fusion framework mentions A/B conditions and an ANOVA table, but the experimental specification and printed statistics do not establish a sufficiently documented validation protocol.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3777730.3777806.pdf"
+    "source_url": "https://doi.org/10.1145/3777730.3777806",
+    "public_record_id": "S123"
   },
   {
     "source_key": "P2__3777730.3777843",
@@ -1349,7 +1467,8 @@
     "study_id": "S124",
     "reason": "Own bibliometric workflow, parameters and cluster diagnostics are reported for 1,103 records; those diagnostics are not validation of a new game-development artifact.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3777730.3777843.pdf"
+    "source_url": "https://doi.org/10.1145/3777730.3777843",
+    "public_record_id": "S124"
   },
   {
     "source_key": "P2___166",
@@ -1360,7 +1479,8 @@
     "study_id": null,
     "reason": "Duplicate of P2__3709347.3743837",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__166.pdf"
+    "source_url": "",
+    "public_record_id": "D002"
   },
   {
     "source_key": "P2___181",
@@ -1371,7 +1491,8 @@
     "study_id": "S071",
     "reason": "GNN decision modeling informs production interface changes; pre/post player behavior is compared with and without companion mode, with limitations of nonrandom deployment stated.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__181.pdf"
+    "source_url": "https://doi.org/10.1145/3748625",
+    "public_record_id": "S071"
   },
   {
     "source_key": "P2___184",
@@ -1382,7 +1503,8 @@
     "study_id": null,
     "reason": "Duplicate of P2__3773365.3773548",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__184.pdf"
+    "source_url": "",
+    "public_record_id": "D003"
   },
   {
     "source_key": "P2___278",
@@ -1393,7 +1515,8 @@
     "study_id": "S083",
     "reason": "Survey reports search/snowballing and synthesizes platforms and agent evaluations; no original agent experiment is counted.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__278.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2025.3577552",
+    "public_record_id": "S083"
   },
   {
     "source_key": "P2___286",
@@ -1404,7 +1527,8 @@
     "study_id": "S086",
     "reason": "Narrative PCG review reports its search scope and discusses model families; comparison tables summarize literature rather than a new implementation experiment.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__286.pdf"
+    "source_url": "https://doi.org/10.1109/tensymp63728.2025.11144949",
+    "public_record_id": "S086"
   },
   {
     "source_key": "P2___287",
@@ -1415,7 +1539,8 @@
     "study_id": "S087",
     "reason": "Imitation-learning bots use pixel-free sensors in a commercial-standard shooter; quantitative experiments and human/bot video evaluation are described.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__287.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2025.3593919",
+    "public_record_id": "S087"
   },
   {
     "source_key": "P2___288",
@@ -1426,7 +1551,8 @@
     "study_id": "S088",
     "reason": "PRISMA-style synthesis reports criteria and quality questions for 99 works; appraisal of the review is distinguished from validation of a new asset generator.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__288.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2024.3487054",
+    "public_record_id": "S088"
   },
   {
     "source_key": "P2___290",
@@ -1437,7 +1563,8 @@
     "study_id": "S089",
     "reason": "OS-CNN event prediction and LLaMA commentary are evaluated against several models, with a ten-enthusiast commentary study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__290.pdf"
+    "source_url": "https://doi.org/10.3390/math13172738",
+    "public_record_id": "S089"
   },
   {
     "source_key": "P2___294",
@@ -1448,7 +1575,8 @@
     "study_id": "S090",
     "reason": "Strimko and Flow generation compare WFC, depth-first search and genetic algorithms under defined quality and runtime measures.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__294.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2024.3368017",
+    "public_record_id": "S090"
   },
   {
     "source_key": "P2___298",
@@ -1459,7 +1587,8 @@
     "study_id": "S092",
     "reason": "Industry collaboration uses individual sequence mining and expert interpretation to validate and discover tactics in a commercially available tower-defence game.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__298.pdf"
+    "source_url": "https://doi.org/10.1016/j.entcom.2025.100963",
+    "public_record_id": "S092"
   },
   {
     "source_key": "P2___299",
@@ -1470,7 +1599,8 @@
     "study_id": "S093",
     "reason": "Unity implementation compares trained agents with behavior-tree AI and includes player feedback; integration details and learning settings are reported.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__299.pdf"
+    "source_url": "https://doi.org/10.1016/j.entcom.2025.101007",
+    "public_record_id": "S093"
   },
   {
     "source_key": "P2___300",
@@ -1481,7 +1611,8 @@
     "study_id": "S094",
     "reason": "Whisper transcription and text classifiers are evaluated on labeled online-game speech, with classifier and sampling comparisons.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__300.pdf"
+    "source_url": "https://doi.org/10.1016/j.entcom.2025.101009",
+    "public_record_id": "S094"
   },
   {
     "source_key": "P2___301",
@@ -1492,7 +1623,8 @@
     "study_id": "S095",
     "reason": "Review selects 34 of 547 records and documents another researcher's review of extraction; listed evaluation outcomes belong to the included DDA papers.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__301.pdf"
+    "source_url": "https://doi.org/10.1016/j.entcom.2025.101041",
+    "public_record_id": "S095"
   },
   {
     "source_key": "P2___305",
@@ -1503,7 +1635,8 @@
     "study_id": "S097",
     "reason": "AI gameplay experience and game-design-document analysis are compared on one casual-game prototype; no independent human playtest is inferred.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__305.pdf"
+    "source_url": "https://doi.org/10.1080/10447318.2025.2587239",
+    "public_record_id": "S097"
   },
   {
     "source_key": "P2___311",
@@ -1514,7 +1647,8 @@
     "study_id": "S098",
     "reason": "GCN/transformer engagement model is evaluated on PUBG and cross-domain FIFA/Street Fighter data; participant sessions and reference engagement measures are reported.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__311.pdf"
+    "source_url": "https://doi.org/10.1109/ojim.2025.3555326",
+    "public_record_id": "S098"
   },
   {
     "source_key": "P2___330",
@@ -1525,7 +1659,8 @@
     "study_id": "S101",
     "reason": "Few-shot engagement models use the GameVibe corpus and compare metric/contrastive and end-to-end approaches across explicit task settings.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__330.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-031-92387-6_27",
+    "public_record_id": "S101"
   },
   {
     "source_key": "P1X_41",
@@ -1536,7 +1671,8 @@
     "study_id": "S015",
     "reason": "The speech-server architecture integrates trained recognition and pronunciation models into a mobile game and adapts game settings; quantitative model comparisons are reported, while pedagogical testing is future work.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/41.pdf"
+    "source_url": "https://doi.org/10.1109/access.2023.3304274",
+    "public_record_id": "S015"
   },
   {
     "source_key": "P1X_42",
@@ -1549,7 +1685,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/42.pdf"
+    "source_url": "",
+    "public_record_id": "X020"
   },
   {
     "source_key": "P1X_43",
@@ -1560,7 +1697,8 @@
     "study_id": "S016",
     "reason": "A concrete VR-game software architecture links biometric processing, profiling and AI-based difficulty adaptation; the system is in development and clinical validation is planned, not completed.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/43.pdf"
+    "source_url": "https://doi.org/10.3390/electronics10182260",
+    "public_record_id": "S016"
   },
   {
     "source_key": "P1X_44",
@@ -1573,7 +1711,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/44.pdf"
+    "source_url": "",
+    "public_record_id": "X021"
   },
   {
     "source_key": "P1X_46",
@@ -1586,7 +1725,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/46.pdf"
+    "source_url": "",
+    "public_record_id": "X022"
   },
   {
     "source_key": "P1X_47",
@@ -1599,7 +1739,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/47.pdf"
+    "source_url": "",
+    "public_record_id": "X023"
   },
   {
     "source_key": "P1X_48",
@@ -1610,7 +1751,8 @@
     "study_id": "S017",
     "reason": "Original triple-blind mixed-method evaluation compares versions of mixed-initiative procedural level-design support; the actual study is not the inherited evolutionary-variety label.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/48.pdf"
+    "source_url": "https://doi.org/10.1109/tg.2021.3086215",
+    "public_record_id": "S017"
   },
   {
     "source_key": "P1X_49",
@@ -1621,7 +1763,8 @@
     "study_id": "S018",
     "reason": "Secondary comparison of text-to-3D scene-generation methods addresses authoring game-based learning scenes; results of reviewed tools are not counted as new technical validation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/49.pdf"
+    "source_url": "https://doi.org/10.1109/cscs59211.2023.00105",
+    "public_record_id": "S018"
   },
   {
     "source_key": "P1X_52",
@@ -1634,7 +1777,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/52.pdf"
+    "source_url": "",
+    "public_record_id": "X024"
   },
   {
     "source_key": "P1X_53",
@@ -1647,7 +1791,8 @@
     "exclusion_codes": [
       "E3"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/53.pdf"
+    "source_url": "",
+    "public_record_id": "X025"
   },
   {
     "source_key": "P1X_56",
@@ -1658,7 +1803,8 @@
     "study_id": "S023",
     "reason": "Unity ML-Agents/PPO generation produces dungeons and is assessed against manually produced content through technical and player-oriented evaluation.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/56.pdf"
+    "source_url": "https://doi.org/10.1109/sbgames51465.2020.00022",
+    "public_record_id": "S023"
   },
   {
     "source_key": "P1X_57",
@@ -1669,7 +1815,8 @@
     "study_id": "S024",
     "reason": "Repulsive-curve optimization creates race tracks and reports geometric/drivability assessments; a reused racing agent does not automatically make RL the generation method.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/57.pdf"
+    "source_url": "https://doi.org/10.1109/cog60054.2024.10645670",
+    "public_record_id": "S024"
   },
   {
     "source_key": "P1X_58",
@@ -1680,7 +1827,8 @@
     "study_id": "S025",
     "reason": "Constraint-based mixed-initiative game creation is illustrated with rhetorical game examples and preliminary feedback; no formal user-validation protocol is inferred.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/58.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v16i1.7417",
+    "public_record_id": "S025"
   },
   {
     "source_key": "P1X_59",
@@ -1691,7 +1839,8 @@
     "study_id": "S026",
     "reason": "N-gram models are combined with MAP-Elites for procedural game content, with quantitative quality/diversity experiments and comparison conditions.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/59.pdf"
+    "source_url": "https://doi.org/10.1145/3472538.3472599",
+    "public_record_id": "S026"
   },
   {
     "source_key": "P1X_60",
@@ -1704,7 +1853,8 @@
     "exclusion_codes": [
       "E1"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/60.pdf"
+    "source_url": "",
+    "public_record_id": "X026"
   },
   {
     "source_key": "P1X_61",
@@ -1715,7 +1865,8 @@
     "study_id": "S027",
     "reason": "Working WFC-inspired music-composition prototype supports game-content creation; illustrative outputs and informal sessions are distinguished from the formal validation left to future work.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/61.pdf"
+    "source_url": "https://doi.org/10.1007/978-3-031-74353-5_20",
+    "public_record_id": "S027"
   },
   {
     "source_key": "P1X_62",
@@ -1726,7 +1877,8 @@
     "study_id": "S028",
     "reason": "Music-theory constraints and quality-diversity search generate game chord progressions; pilot output metrics are reported without an independent user or baseline-comparison protocol.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/62.pdf"
+    "source_url": "https://ceur-ws.org/Vol-3626/#paper2",
+    "public_record_id": "S028"
   },
   {
     "source_key": "P1X_65",
@@ -1739,7 +1891,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/65.pdf"
+    "source_url": "",
+    "public_record_id": "X027"
   },
   {
     "source_key": "P1X_70",
@@ -1750,7 +1903,8 @@
     "study_id": "S032",
     "reason": "Interactive latent-space evolution for GAN level generation is evaluated through a user study and comparison conditions; it is not an RL difficulty-adaptation study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/70.pdf"
+    "source_url": "https://doi.org/10.1145/3377930.3389821",
+    "public_record_id": "S032"
   },
   {
     "source_key": "P1X_92",
@@ -1763,7 +1917,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/92.pdf"
+    "source_url": "",
+    "public_record_id": "X028"
   },
   {
     "source_key": "P1X_107",
@@ -1774,7 +1929,8 @@
     "study_id": "S046",
     "reason": "Grammar/evolution-based quest authoring compares manual, automatic and mixed-initiative creation and expressive range; it is not a terrain GAN.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/107.pdf"
+    "source_url": "https://doi.org/10.1145/3472538.3472544",
+    "public_record_id": "S046"
   },
   {
     "source_key": "P1X_108",
@@ -1787,7 +1943,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/108.pdf"
+    "source_url": "",
+    "public_record_id": "X029"
   },
   {
     "source_key": "P1X_112",
@@ -1798,7 +1955,8 @@
     "study_id": "S048",
     "reason": "Rule/rewrite-based prototyping supports videogame design and reports a 36-user assessment; neither texture synthesis nor a GAN is inferred from the inherited label.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/112.pdf"
+    "source_url": "https://doi.org/10.17533/udea.redin.20200369",
+    "public_record_id": "S048"
   },
   {
     "source_key": "P1X_122",
@@ -1811,7 +1969,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/122.pdf"
+    "source_url": "",
+    "public_record_id": "X030"
   },
   {
     "source_key": "P1X_132",
@@ -1824,7 +1983,8 @@
     "exclusion_codes": [
       "E2"
     ],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/132.pdf"
+    "source_url": "",
+    "public_record_id": "X031"
   },
   {
     "source_key": "P1X_138",
@@ -1835,6 +1995,7 @@
     "study_id": "S057",
     "reason": "Single-example GAN generation evaluates coherent game-level style with original generation metrics and comparison conditions, not a sketch-to-level authoring study.",
     "exclusion_codes": [],
-    "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/138.pdf"
+    "source_url": "https://doi.org/10.1609/aiide.v16i1.7401",
+    "public_record_id": "S057"
   }
 ]

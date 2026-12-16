@@ -55,3 +55,8 @@ python3 auditoria_appraisal/verificar_auditoria.py
 ```
 
 Ambos informes deben mostrar `PASS`. `verificar_version.py` recalcula los marginales, los cruces, los conteos PRISMA, los códigos y la correspondencia de las tablas. La segunda verificación revisa los 125 registros de appraisal, 21 fuentes inspeccionadas, que no se simularon votos humanos y las 23 respuestas con ubicación.
+
+
+## Public source links
+
+The 125 included records use 122 DOI links (including one arXiv preprint DOI) and three official CEUR source links. Local archive paths and hashes describe the assessed versions. Excluded or duplicate records without a verified bibliographic link have a blank source_url. See DOI_Y_ENLACES_125.csv.
