@@ -45,18 +45,10 @@ La respuesta a los revisores distingue los cambios implementados de esta limitac
 
 La carta contiene 23 respuestas con la preocupación resumida, la acción informada, la limitación que permanece cuando corresponde y ubicaciones por sección/apéndice. Las referencias a números de línea antiguos se retiraron. La respuesta confirma que AutoGT y Beyond Authorial Burden forman parte de las 33 exclusiones a texto completo.
 
-## Verificación ejecutable
+## Verificación del repositorio
 
-Desde esta carpeta, ejecutar:
-
-```bash
-python3 verificar_version.py
-python3 auditoria_appraisal/verificar_auditoria.py
-```
-
-Ambos informes deben mostrar `PASS`. `verificar_version.py` recalcula los marginales, los cruces, los conteos PRISMA, los códigos y la correspondencia de las tablas. La segunda verificación revisa los 125 registros de appraisal, 21 fuentes inspeccionadas, que no se simularon votos humanos y las 23 respuestas con ubicación.
-
+Desde la raíz del repositorio, ejecutar `python3 verify_dataset.py`. El resultado esperado es `PASS`. El script contrasta los recuentos y las matrices del conjunto de datos. La verificación del manuscrito se realiza por separado con sus archivos de entrega.
 
 ## Public source links
 
-The 125 included records use 122 DOI links (including one arXiv preprint DOI) and three official CEUR source links. Local archive paths and hashes describe the assessed versions. Excluded or duplicate records without a verified bibliographic link have a blank source_url. See DOI_Y_ENLACES_125.csv.
+The 125 included records use 122 DOI links (including one arXiv preprint DOI) and three official CEUR source links. Local archive paths and hashes describe the assessed versions. Excluded or duplicate records without a verified bibliographic link have a blank source_url. See Supplementary_Data/publication_links.csv.
