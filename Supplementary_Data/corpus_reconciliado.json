@@ -6,7 +6,7 @@
       "filename": "3.pdf",
       "repository_path": "pdfs/2020-2024/Included/3.pdf",
       "title": "A Critical Evaluation of Procedural Content Generation Approaches for Digital Twins",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/3.pdf",
+      "source_url": "https://doi.org/10.1155/2022/5629645",
       "sha256": "b505ef5d0368b69c88f71c036507952ff8ac5fca396270b85deadbfbd2eab456",
       "pages": 13,
       "TA": [
@@ -55,7 +55,7 @@
       "filename": "13.pdf",
       "repository_path": "pdfs/2020-2024/Included/13.pdf",
       "title": "AI-Powered Game Design: Experts Employing ChatGPT in the Game Design Process",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/13.pdf",
+      "source_url": "https://doi.org/10.55549/epstem.1406194",
       "sha256": "f6e01e8a576093202a1da76f4b5cdb212635b4a04df125bb1e243524fe0fb7fd",
       "pages": 9,
       "TA": [
@@ -104,7 +104,7 @@
       "filename": "15.pdf",
       "repository_path": "pdfs/2020-2024/Included/15.pdf",
       "title": "A Multifaceted Surrogate Model for Search-Based Procedural Content Generation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/15.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2019.2931044",
       "sha256": "00accaec30c76d1d54ebd51e56b7646d4147cf00c5336cc3e1ec0a678d39c5c5",
       "pages": 12,
       "TA": [
@@ -155,7 +155,7 @@
       "filename": "23.pdf",
       "repository_path": "pdfs/2020-2024/Included/23.pdf",
       "title": "A Synset-Based Recommender Method for Mixed-Initiative Narrative World Creation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/23.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-030-92300-6_2",
       "sha256": "3f7ad2cde8a9481919465b515a6bcae3535231853874c17b70a55075aa0b99b8",
       "pages": 16,
       "TA": [
@@ -201,7 +201,7 @@
       "filename": "24.pdf",
       "repository_path": "pdfs/2020-2024/Included/24.pdf",
       "title": "A User-centered Framework for Human-AI Co-creativity",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/24.pdf",
+      "source_url": "https://doi.org/10.1145/3613905.3650929",
       "sha256": "01197f4244cb6e2a837eb68a81508a9d2c9789f57df0b501f38d74b9b6ce76c7",
       "pages": 10,
       "TA": [
@@ -246,7 +246,7 @@
       "filename": "26.pdf",
       "repository_path": "pdfs/2020-2024/Included/26.pdf",
       "title": "Automatic Generation of Affective 3D Virtual Environments from 2D Images",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/26.pdf",
+      "source_url": "https://doi.org/10.5220/0008951301130124",
       "sha256": "aeb8bf69f1cd4d5e662357054ab6fb669bebaacb90517fec5b73b6ac6df435e5",
       "pages": 12,
       "TA": [
@@ -303,7 +303,7 @@
       "filename": "27.pdf",
       "repository_path": "pdfs/2020-2024/Included/27.pdf",
       "title": "Baba is Y'all 2.0: Design and Investigation of a Collaborative Mixed-Initiative System",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/27.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2022.3223527",
       "sha256": "91a456aa3d410a4835c41cf7e401bc5521aaa20bab6be0e5a1640ccd7a8f6ba2",
       "pages": 15,
       "TA": [
@@ -359,7 +359,7 @@
       "filename": "28.pdf",
       "repository_path": "pdfs/2020-2024/Included/28.pdf",
       "title": "Balancing Multiplayer Games across Player Skill Levels using Deep Reinforcement Learning",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/28.pdf",
+      "source_url": "https://doi.org/10.5220/0010914200003116",
       "sha256": "566b4e61d07d6f0afc5bc94af6879ebd16d3d2634b2e3c299d2a048c17af725c",
       "pages": 7,
       "TA": [
@@ -409,7 +409,7 @@
       "filename": "29.pdf",
       "repository_path": "pdfs/2020-2024/Included/29.pdf",
       "title": "Biome Generation Tool: A Mixed-Initiative Software for the Procedural Generation of Biomes",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/29.pdf",
+      "source_url": "https://doi.org/10.3390/app13148070",
       "sha256": "191b86657dc448d839e377d9c1b6f1aee566dd5b83d5a7c5c7cd3b414ca5edc6",
       "pages": 14,
       "TA": [
@@ -468,7 +468,7 @@
       "filename": "30.pdf",
       "repository_path": "pdfs/2020-2024/Included/30.pdf",
       "title": "Casual Creation of Tile Maps via Authorable Constraint-Based Generators",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/30.pdf",
+      "source_url": "https://ceur-ws.org/Vol-3217/#paper18",
       "sha256": "934ba48a16d26799aa7c6e5a1ad9893521fef3813f3b390fc8e85c5cda37e6d5",
       "pages": 8,
       "TA": [
@@ -515,7 +515,7 @@
       "filename": "34.pdf",
       "repository_path": "pdfs/2020-2024/Included/34.pdf",
       "title": "Conceptual Game Expansion",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/34.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2021.3060005",
       "sha256": "75d77b4a74a80b9988b68c703915bdbc646f40212b5c9268c043e4b41530bfce",
       "pages": 14,
       "TA": [
@@ -570,7 +570,7 @@
       "filename": "36.pdf",
       "repository_path": "pdfs/2020-2024/Included/36.pdf",
       "title": "Curve-Based Level Generation for a Full-Body VR Rhythm Game",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/36.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v17i1.18918",
       "sha256": "1652aae76621055191fc3fcc8401a43fa710674362c3741ff5c71ed9306e59ff",
       "pages": 3,
       "TA": [
@@ -614,7 +614,7 @@
       "filename": "38.pdf",
       "repository_path": "pdfs/2020-2024/Included/38.pdf",
       "title": "Debugging Procedural Level Designs with Mental Maps",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/38.pdf",
+      "source_url": "https://doi.org/10.1145/3555858.3564252",
       "sha256": "d63a7d84cbcc22d74feec690755ac8bd50709d6d071e71a27868212b76cc55d0",
       "pages": 3,
       "TA": [
@@ -659,7 +659,7 @@
       "filename": "39.pdf",
       "repository_path": "pdfs/2020-2024/Included/39.pdf",
       "title": "Designing Fictional Worlds for Play Through Large Language Models",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/39.pdf",
+      "source_url": "https://doi.org/10.1115/detc2024-143923",
       "sha256": "200f163402efe1a1ee5f9d7ac8349a00e266044dd2dff52076476eefad095dc7",
       "pages": 9,
       "TA": [
@@ -709,7 +709,7 @@
       "filename": "41.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/41.pdf",
       "title": "Developing an AI-Assisted Low-Resource Spoken Language Learning App for Children",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/41.pdf",
+      "source_url": "https://doi.org/10.1109/access.2023.3304274",
       "sha256": "22eb63a39d0921710d367e3eda812544cc64da358ede2de4b5c5e5c9e28f6342",
       "pages": 13,
       "TA": [
@@ -759,7 +759,7 @@
       "filename": "43.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/43.pdf",
       "title": "Digital Technologies for Innovative Mental Health Rehabilitation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/43.pdf",
+      "source_url": "https://doi.org/10.3390/electronics10182260",
       "sha256": "0824ff482393459738d9231231b3a0a48f3feb06d1c46d45bf3d375880c6af46",
       "pages": 15,
       "TA": [
@@ -807,7 +807,7 @@
       "filename": "48.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/48.pdf",
       "title": "Evaluating Mixed-Initiative Procedural Level Design Tools using a Triple-Blind Mixed-Method User Study",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/48.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2021.3086215",
       "sha256": "c29b701309e21c5b8605aa891e3717da9592a53827c985000a635b6cff83586b",
       "pages": 18,
       "TA": [
@@ -856,7 +856,7 @@
       "filename": "49.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/49.pdf",
       "title": "Evaluating the Usage of Text to 3D Scene Generation Methods in Game-Based Learning",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/49.pdf",
+      "source_url": "https://doi.org/10.1109/cscs59211.2023.00105",
       "sha256": "6dd58905f845eb7d7366d18834c1c533ed7643e8f297faba5303a6d33932eb9d",
       "pages": 8,
       "TA": [
@@ -903,7 +903,7 @@
       "filename": "50.pdf",
       "repository_path": "pdfs/2020-2024/Included/50.pdf",
       "title": "Evaluation of a Multi-Agent Human-in-the-Loop Game Design System",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/50.pdf",
+      "source_url": "https://doi.org/10.1145/3531009",
       "sha256": "5b6fbf923c3e14aaabb85c9e7f177e8b57e9e9eab3ae6e401d7d3d747a7aab10",
       "pages": 29,
       "TA": [
@@ -960,7 +960,7 @@
       "filename": "51.pdf",
       "repository_path": "pdfs/2020-2024/Included/51.pdf",
       "title": "Exploring Minecraft Settlement Generators with Generative Shift Analysis",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/51.pdf",
+      "source_url": "https://doi.org/10.48550/arXiv.2309.05371",
       "sha256": "caa4affff4616a5218b6dd88bb145a2f62d2c546c06694ee76c65383b786b782",
       "pages": 11,
       "TA": [
@@ -1009,7 +1009,7 @@
       "filename": "54.pdf",
       "repository_path": "pdfs/2020-2024/Included/54.pdf",
       "title": "Generating Lode Runner Levels by Learning Player Paths with LSTMs",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/54.pdf",
+      "source_url": "https://doi.org/10.1145/3472538.3472602",
       "sha256": "f89dac154930d2fc5ca884eb6f2c8d536be5460e02a3f2ebdd53f9ef54aadbb0",
       "pages": 7,
       "TA": [
@@ -1060,7 +1060,7 @@
       "filename": "55.pdf",
       "repository_path": "pdfs/2020-2024/Included/55.pdf",
       "title": "Generating Object Placements for Optimum Exploration and Unpredictability in Medium-Coupling Educational Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/55.pdf",
+      "source_url": "https://doi.org/10.1109/3ict51146.2020.9311976",
       "sha256": "1725d760ad15a86d70029580862b30a0c2debd4f431f42864a39a982494da09a",
       "pages": 6,
       "TA": [
@@ -1107,7 +1107,7 @@
       "filename": "56.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/56.pdf",
       "title": "Generating Procedural Dungeons using Machine Learning Methods",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/56.pdf",
+      "source_url": "https://doi.org/10.1109/sbgames51465.2020.00022",
       "sha256": "c868986991aa4f921b332a80a5918b6a8dcf63bda629364bdfc3e720e0de922c",
       "pages": 7,
       "TA": [
@@ -1156,7 +1156,7 @@
       "filename": "57.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/57.pdf",
       "title": "Generating Race Tracks with Repulsive Curves",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/57.pdf",
+      "source_url": "https://doi.org/10.1109/cog60054.2024.10645670",
       "sha256": "f73fadf96d8a3889f928818f98b792c56f34ab6a13c7355559d9f599bebd05f6",
       "pages": 8,
       "TA": [
@@ -1202,7 +1202,7 @@
       "filename": "58.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/58.pdf",
       "title": "Germinate: A Mixed-Initiative Casual Creator for Rhetorical Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/58.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v16i1.7417",
       "sha256": "816e52c1261eb55597de49ef875d9c5460558394132d75552267b21e9de0bfa4",
       "pages": 7,
       "TA": [
@@ -1247,7 +1247,7 @@
       "filename": "59.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/59.pdf",
       "title": "Gram-Elites: N-Gram Based Quality-Diversity Search",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/59.pdf",
+      "source_url": "https://doi.org/10.1145/3472538.3472599",
       "sha256": "21d35576ecbf7c32f32c6c5b646a44579e32c6af6734025811ff1498304976ba",
       "pages": 6,
       "TA": [
@@ -1295,7 +1295,7 @@
       "filename": "61.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/61.pdf",
       "title": "Harmony in Hierarchy: Mixed-Initiative Music Composition Inspired by WFC",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/61.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-031-74353-5_20",
       "sha256": "1ec1347dd20555feefe66bccb9f5f1c185dbe844e590c08675c1e6ec8d6671a8",
       "pages": 11,
       "TA": [
@@ -1340,7 +1340,7 @@
       "filename": "62.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/62.pdf",
       "title": "HarmonyMapper: Generating Emotionally Diverse Chord Progressions for Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/62.pdf",
+      "source_url": "https://ceur-ws.org/Vol-3626/#paper2",
       "sha256": "7a08b156c6e00c629c37d375c0aa5cd3e6762f37a2f182f40699da7945cf9c79",
       "pages": 10,
       "TA": [
@@ -1388,7 +1388,7 @@
       "filename": "63.pdf",
       "repository_path": "pdfs/2020-2024/Included/63.pdf",
       "title": "Honey, I'm Home: An Adventure Game with Procedurally Generated Narrative Puzzles",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/63.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-030-62516-0_30",
       "sha256": "7ac90548097fcdd35ad3e08b68574272bba30f5aeb1667677bb19d84406b283d",
       "pages": 4,
       "TA": [
@@ -1439,7 +1439,7 @@
       "filename": "66.pdf",
       "repository_path": "pdfs/2020-2024/Included/66.pdf",
       "title": "Impressions of the GDMC AI Settlement Generation Challenge in Minecraft",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/66.pdf",
+      "source_url": "https://doi.org/10.1145/3555858.3555940",
       "sha256": "576c5b6872472344e1bbf1985249e2bafc3a3f1a1fe7574fa323802343b3dc94",
       "pages": 28,
       "TA": [
@@ -1490,7 +1490,7 @@
       "filename": "69.pdf",
       "repository_path": "pdfs/2020-2024/Included/69.pdf",
       "title": "Interactive Constrained MAP-Elites: Analysis and Evaluation of the Expressiveness of the Feature Dimensions",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/69.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2020.3046133",
       "sha256": "804113e3219178e88f3bac97c33e89391823060d86bc377f680e0e33734433e0",
       "pages": 10,
       "TA": [
@@ -1544,7 +1544,7 @@
       "filename": "70.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/70.pdf",
       "title": "Interactive Evolution and Exploration Within Latent Level-Design Space of Generative Adversarial Networks",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/70.pdf",
+      "source_url": "https://doi.org/10.1145/3377930.3389821",
       "sha256": "d112706f5cd6c0f0836e01fe3a81a93f2ca4abcc3afe859993788d15c94b8144",
       "pages": 9,
       "TA": [
@@ -1593,7 +1593,7 @@
       "filename": "71.pdf",
       "repository_path": "pdfs/2020-2024/Included/71.pdf",
       "title": "Interactive Latent Variable Evolution for the Generation of Minecraft Structures",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/71.pdf",
+      "source_url": "https://doi.org/10.1145/3582437.3587208",
       "sha256": "76770d6d692acaaa200f1ad0bc8bda1aa1d41524169a83c6d31d368a37180fa0",
       "pages": 8,
       "TA": [
@@ -1649,7 +1649,7 @@
       "filename": "73.pdf",
       "repository_path": "pdfs/2020-2024/Included/73.pdf",
       "title": "Tessera: A Practical System for Extended WaveFunctionCollapse",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/73.pdf",
+      "source_url": "https://doi.org/10.1145/3472538.3472605",
       "sha256": "69116c83fb1ee703193cbb55b43c81b4b2f75668545a1c89f55221ee47da0c66",
       "pages": 7,
       "TA": [
@@ -1695,7 +1695,7 @@
       "filename": "77.pdf",
       "repository_path": "pdfs/2020-2024/Included/77.pdf",
       "title": "Learning Controllable 3D Level Generators",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/77.pdf",
+      "source_url": "https://doi.org/10.1145/3555858.3563273",
       "sha256": "d68cdafa311d89e351f95da37c4543402e6635f45296f89782c13d3e27212f96",
       "pages": 9,
       "TA": [
@@ -1743,7 +1743,7 @@
       "filename": "78.pdf",
       "repository_path": "pdfs/2020-2024/Included/78.pdf",
       "title": "Learning to Evolve Procedural Content in Games Using Cultural Algorithms",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/78.pdf",
+      "source_url": "https://doi.org/10.1109/transai54797.2022.00026",
       "sha256": "90621b845789d816b8d7fa06758bd573c59507dda84ad6a782e5ffe93492a4db",
       "pages": 10,
       "TA": [
@@ -1793,7 +1793,7 @@
       "filename": "79.pdf",
       "repository_path": "pdfs/2020-2024/Included/79.pdf",
       "title": "Level Building Sidekick: An AI-Assisted Level Editor Package for Unity",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/79.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v19i1.27535",
       "sha256": "b4ac702e0a3f4a4e87b8ce06df80641f405ae4d7583f42439b4b34d7a1f9eb8a",
       "pages": 8,
       "TA": [
@@ -1849,7 +1849,7 @@
       "filename": "80.pdf",
       "repository_path": "pdfs/2020-2024/Included/80.pdf",
       "title": "Level Generation Through Large Language Models",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/80.pdf",
+      "source_url": "https://doi.org/10.1145/3582437.3587211",
       "sha256": "000324f04a803f3d9e0234bd193c086fbb3dd1c0a7e19171169baa80c4fc2d6d",
       "pages": 9,
       "TA": [
@@ -1898,7 +1898,7 @@
       "filename": "84.pdf",
       "repository_path": "pdfs/2020-2024/Included/84.pdf",
       "title": "Lode Enhancer: Level Co-creation Through Scaling",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/84.pdf",
+      "source_url": "https://doi.org/10.1145/3582437.3587206",
       "sha256": "6311c54255b9590b335fc5c2371e18757be60ec74fe222bc7609fd38f3323216",
       "pages": 9,
       "TA": [
@@ -1949,7 +1949,7 @@
       "filename": "86.pdf",
       "repository_path": "pdfs/2020-2024/Included/86.pdf",
       "title": "miWFC: Designer Empowerment through Mixed-Initiative Wave Function Collapse",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/86.pdf",
+      "source_url": "https://doi.org/10.1145/3555858.3563266",
       "sha256": "6036aa0b6ae416b9234a714875b753cbc70661e3016dcafa3cfb9bfe85911513",
       "pages": 8,
       "TA": [
@@ -2003,7 +2003,7 @@
       "filename": "89.pdf",
       "repository_path": "pdfs/2020-2024/Included/89.pdf",
       "title": "MyRoom: A Unity Plugin for Procedural and Interactive Indoor Scene Synthesis",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/89.pdf",
+      "source_url": "https://doi.org/10.1109/cog57401.2023.10333189",
       "sha256": "663c2c48925c41c6abacbbe135b03623c64bd524c9254d93fd296e6f80bfe618",
       "pages": 2,
       "TA": [
@@ -2056,7 +2056,7 @@
       "filename": "96.pdf",
       "repository_path": "pdfs/2020-2024/Included/96.pdf",
       "title": "Phylogenix: Bringing Phylogenetics to Unity",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/96.pdf",
+      "source_url": "https://doi.org/10.1145/3646548.3676604",
       "sha256": "207c884e2910142c7f216983177a9fc26b29c38aa9cac59908dc1945bfafdef4",
       "pages": 4,
       "TA": [
@@ -2104,7 +2104,7 @@
       "filename": "97.pdf",
       "repository_path": "pdfs/2020-2024/Included/97.pdf",
       "title": "Pixel Art Character Generation as an Image-to-Image Translation Problem using GANs",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/97.pdf",
+      "source_url": "https://doi.org/10.1016/j.gmod.2024.101213",
       "sha256": "b40f11237fe2276387bba1a2492614a63a3731031e1afc277432f10180d6c70e",
       "pages": 14,
       "TA": [
@@ -2158,7 +2158,7 @@
       "filename": "101.pdf",
       "repository_path": "pdfs/2020-2024/Included/101.pdf",
       "title": "Practical PCG Through Large Language Models",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/101.pdf",
+      "source_url": "https://doi.org/10.1109/cog57401.2023.10333197",
       "sha256": "7825c4353de8af203aedd64d3d630dd1902c3664c454ed2ef820337840dbded4",
       "pages": 4,
       "TA": [
@@ -2208,7 +2208,7 @@
       "filename": "105.pdf",
       "repository_path": "pdfs/2020-2024/Included/105.pdf",
       "title": "Procedural Video Game Scene Generation by Genetic and Neutrosophic WASPAS Algorithms",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/105.pdf",
+      "source_url": "https://doi.org/10.3390/app12020772",
       "sha256": "9fdc852411e400cbd9054ad9d2dd84e3d3caef7287f74621a1141d63df9ea245",
       "pages": 16,
       "TA": [
@@ -2257,7 +2257,7 @@
       "filename": "107.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/107.pdf",
       "title": "Questgram [Qg]: Toward a Mixed-Initiative Quest Generation Tool",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/107.pdf",
+      "source_url": "https://doi.org/10.1145/3472538.3472544",
       "sha256": "3d45d7e90d9c6585d9bbbc099b6a6ff9fb0f431ad40c4d86212550f6df7ab6c1",
       "pages": 10,
       "TA": [
@@ -2307,7 +2307,7 @@
       "filename": "111.pdf",
       "repository_path": "pdfs/2020-2024/Included/111.pdf",
       "title": "Search-Based Automated Play Testing of Computer Games: A Model-Based Approach",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/111.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-030-88106-1_5",
       "sha256": "f7c940c55652ab7d6166f18ce3eb621030f8a4e16f94e6ee4becb31db4aaa9e0",
       "pages": 16,
       "TA": [
@@ -2366,7 +2366,7 @@
       "filename": "112.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/112.pdf",
       "title": "Semi-Automatic Construction of Video Game Design Prototypes with MaruGen",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/112.pdf",
+      "source_url": "https://doi.org/10.17533/udea.redin.20200369",
       "sha256": "4e11c7508c86f2ee5de9437d449beddcf19261b4c2db3a873c073ce415e4143e",
       "pages": 12,
       "TA": [
@@ -2413,7 +2413,7 @@
       "filename": "120.pdf",
       "repository_path": "pdfs/2020-2024/Included/120.pdf",
       "title": "Squeezer: A Mixed-Initiative Tool for Designing Juice Effects",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/120.pdf",
+      "source_url": "https://doi.org/10.1145/3472538.3472575",
       "sha256": "805ea5e9b749df9b62b95b08316b6a72ae6ec5d2f866a25081f7f14878fb9744",
       "pages": 11,
       "TA": [
@@ -2471,7 +2471,7 @@
       "filename": "121.pdf",
       "repository_path": "pdfs/2020-2024/Included/121.pdf",
       "title": "Start Small: Training Controllable Game Level Generators without Training Data by Learning at Multiple Sizes",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/121.pdf",
+      "source_url": "https://doi.org/10.1016/j.aej.2023.04.019",
       "sha256": "642ae2e1283c6202f29750868aeab883b954204f07b3ba2cd95dfcbfa868add3",
       "pages": 16,
       "TA": [
@@ -2525,7 +2525,7 @@
       "filename": "123.pdf",
       "repository_path": "pdfs/2020-2024/Included/123.pdf",
       "title": "Story Designer: Towards a Mixed-Initiative Tool to Create Narrative Structures",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/123.pdf",
+      "source_url": "https://doi.org/10.1145/3555858.3555929",
       "sha256": "362698d8c03a6b331228824a1398666aaaf73e59bd610268eba62934a512240e",
       "pages": 9,
       "TA": [
@@ -2577,7 +2577,7 @@
       "filename": "125.pdf",
       "repository_path": "pdfs/2020-2024/Included/125.pdf",
       "title": "SuSketch: Surrogate Models of Gameplay as a Design Assistant",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/125.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2021.3068360",
       "sha256": "c7a74f2d3cee90ead6c6970c1d1a690fe07d9f490673dfa6429497945cf18079",
       "pages": 11,
       "TA": [
@@ -2632,7 +2632,7 @@
       "filename": "126.pdf",
       "repository_path": "pdfs/2020-2024/Included/126.pdf",
       "title": "Systematic Review of GAN for Enhancing Efficiency in AI in Gaming",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/126.pdf",
+      "source_url": "https://doi.org/10.1109/acroset62108.2024.10743943",
       "sha256": "469afc45912368b13bb4d1871de71c6e963b20e70a2d54ecb3a78970a2183a33",
       "pages": 8,
       "TA": [
@@ -2676,7 +2676,7 @@
       "filename": "130.pdf",
       "repository_path": "pdfs/2020-2024/Included/130.pdf",
       "title": "Temporally Coherent Video Cartoonization for Animation Scenery Generation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/130.pdf",
+      "source_url": "https://doi.org/10.3390/electronics13173462",
       "sha256": "04f429e842566e306067d1e44f2c747e35023a6ec6e5b3328013005c6ccafc39",
       "pages": 27,
       "TA": [
@@ -2733,7 +2733,7 @@
       "filename": "135.pdf",
       "repository_path": "pdfs/2020-2024/Included/135.pdf",
       "title": "The Impact of Visualizing Design Gradients for Human Designers",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/135.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v17i1.18886",
       "sha256": "5709fea9896f4b3cee616ed7c2bb803576414ba8b09f444e0010ff970c490884",
       "pages": 8,
       "TA": [
@@ -2787,7 +2787,7 @@
       "filename": "137.pdf",
       "repository_path": "pdfs/2020-2024/Included/137.pdf",
       "title": "TileTerror: A System for Procedurally Generating 2D Horror Maps",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/137.pdf",
+      "source_url": "https://ceur-ws.org/Vol-3217/#paper13",
       "sha256": "1ae34492a41342b2eadf76629eec14949260c8b3876f753b36b52e2d0909da8e",
       "pages": 7,
       "TA": [
@@ -2834,7 +2834,7 @@
       "filename": "138.pdf",
       "repository_path": "pdfs/2020-2024/Excluded/138.pdf",
       "title": "TOAD-GAN: Coherent Style Level Generation from a Single Example",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Excluded/138.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v16i1.7401",
       "sha256": "ebec8cd4b8662fb2ae9f658752cd89df894334d60275082a6fe6ca42f12568a7",
       "pages": 7,
       "TA": [
@@ -2881,7 +2881,7 @@
       "filename": "139.pdf",
       "repository_path": "pdfs/2020-2024/Included/139.pdf",
       "title": "To Make Sense of Procedurally Generated Dungeons",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/139.pdf",
+      "source_url": "https://doi.org/10.1145/3383668.3419890",
       "sha256": "8ffed0029558b7f31ade9dccffcf3f7e415e8c92d4195e8fcf00e5a5e656ba71",
       "pages": 4,
       "TA": [
@@ -2931,7 +2931,7 @@
       "filename": "141.pdf",
       "repository_path": "pdfs/2020-2024/Included/141.pdf",
       "title": "Designer Modeling through Design Style Clustering",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/141.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2022.3143800",
       "sha256": "a0260033435864b2f30bfadcc96d5cc1c0665267cbccbba9d7da5aca0d7e3adc",
       "pages": 11,
       "TA": [
@@ -2983,7 +2983,7 @@
       "filename": "144.pdf",
       "repository_path": "pdfs/2020-2024/Included/144.pdf",
       "title": "Towards Authoring Open-Ended Behaviors for Narrative Puzzle Games with Large Language Model Support",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/144.pdf",
+      "source_url": "https://doi.org/10.1145/3649921.3656975",
       "sha256": "89806b1546d8fc529980a0cacc2c6371fdbaadfb68f4d1c6bf48c3d5b5d708bd",
       "pages": 4,
       "TA": [
@@ -3034,7 +3034,7 @@
       "filename": "146.pdf",
       "repository_path": "pdfs/2020-2024/Included/146.pdf",
       "title": "Towards Friendly Mixed Initiative Procedural Content Generation: Three Pillars of Industry",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/146.pdf",
+      "source_url": "https://doi.org/10.1145/3402942.3402946",
       "sha256": "34f1dbecd25db8b1f7aad872bbc702a281253e90276d90b523bed48a980c1a83",
       "pages": 4,
       "TA": [
@@ -3079,7 +3079,7 @@
       "filename": "147.pdf",
       "repository_path": "pdfs/2020-2024/Included/147.pdf",
       "title": "Towards Procedural Generation of Narrative Puzzles for Open World Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/147.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-031-47658-7_13",
       "sha256": "cb02fc1dff2be7d1349c4d510581f958e70469ab8cdc82ab11fd813c92fef302",
       "pages": 9,
       "TA": [
@@ -3123,7 +3123,7 @@
       "filename": "151.pdf",
       "repository_path": "pdfs/2020-2024/Included/151.pdf",
       "title": "Using Unconditional Diffusion Models in Level Generation for Super Mario Bros.",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/151.pdf",
+      "source_url": "https://doi.org/10.23919/mva57639.2023.10215856",
       "sha256": "bb205cbac8ea0f500d0c64ddecc578358ad8db7aa998a7445c57ae7cc340468e",
       "pages": 5,
       "TA": [
@@ -3172,7 +3172,7 @@
       "filename": "152.pdf",
       "repository_path": "pdfs/2020-2024/Included/152.pdf",
       "title": "V4Design: Intelligent Analysis and Integration of Multimedia Content for Creative Industries",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2020-2024/Included/152.pdf",
+      "source_url": "https://doi.org/10.1109/jsyst.2022.3217655",
       "sha256": "005eed977fb8fb3d41e1047cd7ccdf0c832fca6eeff70d9b6476a60231cd3daa",
       "pages": 4,
       "TA": [
@@ -3221,7 +3221,7 @@
       "filename": "_162.pdf",
       "repository_path": "pdfs/2025/Included/_162.pdf",
       "title": "3D Facial Thai Speech Animation Generation for Game Development",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_162.pdf",
+      "source_url": "https://doi.org/10.1109/ccet66260.2025.11199531",
       "sha256": "20cf9f97385c012b22ad1e370fbf4d072897952fd08d972e2013807862fc64a7",
       "pages": 7,
       "TA": [
@@ -3276,7 +3276,7 @@
       "filename": "_169.pdf",
       "repository_path": "pdfs/2025/Included/_169.pdf",
       "title": "A Hybrid Co-Finetuning Approach for Visual Bug Detection in Video Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_169.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v21i1.36820",
       "sha256": "294a8d42dccdfc1985a1b84419ab1b4ff73dc247e39d43af502439f8f40ad551",
       "pages": 11,
       "TA": [
@@ -3330,7 +3330,7 @@
       "filename": "_170.pdf",
       "repository_path": "pdfs/2025/Included/_170.pdf",
       "title": "Designer Difficulties: Visualizing the Possibility Spaces of Dynamic Difficulty Adjustment Systems",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_170.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v21i1.36835",
       "sha256": "551e8ec5f3670c594450370989296e4078e20676b3d4445ac87c8bb99d4b4b71",
       "pages": 11,
       "TA": [
@@ -3386,7 +3386,7 @@
       "filename": "_171.pdf",
       "repository_path": "pdfs/2025/Included/_171.pdf",
       "title": "From Explainability to Interpretability: A Case Study on Game AI Using Program Synthesis",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_171.pdf",
+      "source_url": "https://doi.org/10.1609/aiide.v21i1.36849",
       "sha256": "5865ba2ae301ddb808c9d290006b15d621020fa47dfaaefbd78e03c4edc82599",
       "pages": 4,
       "TA": [
@@ -3432,7 +3432,7 @@
       "filename": "_172.pdf",
       "repository_path": "pdfs/2025/Included/_172.pdf",
       "title": "Enhancing Game AI Behaviors with Large Language Models and Agentic AI",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_172.pdf",
+      "source_url": "https://doi.org/10.1145/3696630.3728553",
       "sha256": "f317db999156dfa72ffd034408c41644786bd2f2de1dcbedbd6f518a6ed32120",
       "pages": 12,
       "TA": [
@@ -3488,7 +3488,7 @@
       "filename": "_173.pdf",
       "repository_path": "pdfs/2025/Included/_173.pdf",
       "title": "Enhancing User Experience Evaluation of Graphic Art Style Games through Collaboration with Generative AI",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_173.pdf",
+      "source_url": "https://doi.org/10.1145/3708036.3708042",
       "sha256": "adb0329c3b1821f379808c406edc279ddbc6172c9e81003b479bf58b598ca27e",
       "pages": 9,
       "TA": [
@@ -3542,7 +3542,7 @@
       "filename": "__181.pdf",
       "repository_path": "pdfs/2025/Included/__181.pdf",
       "title": "GNNetic: Unpacking Player Decisions in Multiplayer Card Games to Drive Interface Design Improvements and Personalized Skill Enhancement: An Online Rummy Case Study",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__181.pdf",
+      "source_url": "https://doi.org/10.1145/3748625",
       "sha256": "cd3a81ed70a88a855e1a2c75ab7e5cce6d528e309e6463145623b85259954c54",
       "pages": 36,
       "TA": [
@@ -3600,7 +3600,7 @@
       "filename": "_191.pdf",
       "repository_path": "pdfs/2025/Included/_191.pdf",
       "title": "AI-Driven NPC Dialogues for Immersive Gameplay: Integrating OpenAI's NLP Technology in Unity-Based Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_191.pdf",
+      "source_url": "https://doi.org/10.1109/icvars66454.2025.11198669",
       "sha256": "dc6ba42bd52ca841e1d6176ee0fe9a65643befda5e56fa5fe2373b9295bb4eae",
       "pages": 6,
       "TA": [
@@ -3648,7 +3648,7 @@
       "filename": "_197.pdf",
       "repository_path": "pdfs/2025/Included/_197.pdf",
       "title": "Controllable Procedural Generation of Race Track Surroundings for Iterative Level Design",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_197.pdf",
+      "source_url": "https://doi.org/10.1109/cog64752.2025.11114175",
       "sha256": "b295fe5ef21a8c48ff6cc732d1f4ade43078c1dcf640377915050c35e58a1434",
       "pages": 8,
       "TA": [
@@ -3697,7 +3697,7 @@
       "filename": "_198.pdf",
       "repository_path": "pdfs/2025/Included/_198.pdf",
       "title": "Diversity-Oriented Testing for Competitive Game Agent via Constraint-Guided Adversarial Agent Training",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_198.pdf",
+      "source_url": "https://doi.org/10.1109/tse.2024.3491193",
       "sha256": "a6a867dbb41f0051d08f53c8e2e0fbca6f41075edffd87f175a960b4c2b937ef",
       "pages": 16,
       "TA": [
@@ -3753,7 +3753,7 @@
       "filename": "_208.pdf",
       "repository_path": "pdfs/2025/Included/_208.pdf",
       "title": "Goal-Oriented Interactions in Games Using LLMs",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_208.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2024.3515807",
       "sha256": "907d5e2362d406fe81360cfab783076405eefc58bf77ab593862483511f163e7",
       "pages": 12,
       "TA": [
@@ -3804,7 +3804,7 @@
       "filename": "_223.pdf",
       "repository_path": "pdfs/2025/Included/_223.pdf",
       "title": "NPC Behavior in Games Using Unity ML-Agents: A Reinforcement Learning Approach",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_223.pdf",
+      "source_url": "https://doi.org/10.1109/autocom64127.2025.10956320",
       "sha256": "a5530e70f8b11cb6905ff6c99e9e12cab7b0907044883f6d2e8b93590f9cce7b",
       "pages": 5,
       "TA": [
@@ -3850,7 +3850,7 @@
       "filename": "_228.pdf",
       "repository_path": "pdfs/2025/Included/_228.pdf",
       "title": "Procedural Game Content Generation using Machine Learning",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_228.pdf",
+      "source_url": "https://doi.org/10.1109/ginotech63460.2025.11076961",
       "sha256": "815051c83ad1a1538a671277e8df9a329a55ee5c58fa70d2589feb83a355dea3",
       "pages": 6,
       "TA": [
@@ -3897,7 +3897,7 @@
       "filename": "_231.pdf",
       "repository_path": "pdfs/2025/Included/_231.pdf",
       "title": "Radial-Layered Procedural Dungeon Generation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_231.pdf",
+      "source_url": "https://doi.org/10.1109/iccmc65190.2025.11140898",
       "sha256": "768a80731cd3ffc6c8fb52c5cd7816a8d9f6996d46a533367eae8561430a9cc4",
       "pages": 7,
       "TA": [
@@ -3945,7 +3945,7 @@
       "filename": "_236.pdf",
       "repository_path": "pdfs/2025/Included/_236.pdf",
       "title": "Procedural Game Level Generation with GANs: Potential, Weaknesses, and Unresolved Challenges in the Literature",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_236.pdf",
+      "source_url": "https://doi.org/10.1007/s11042-025-20612-9",
       "sha256": "e9c42af1d3de90c834e820fb0d23d58a148ffa64eee0c680b9bc266cf4874519",
       "pages": 27,
       "TA": [
@@ -3995,7 +3995,7 @@
       "filename": "_241.pdf",
       "repository_path": "pdfs/2025/Included/_241.pdf",
       "title": "Enhancing Character Animation Realism with Generative Adversarial Networks (GANs): A Comparative Method Study",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_241.pdf",
+      "source_url": "https://doi.org/10.1007/s44163-025-00501-8",
       "sha256": "4cd416642c10a80bbb58b153703a9858e59bf3e03bb2717c715b1fd392b77ef1",
       "pages": 18,
       "TA": [
@@ -4050,7 +4050,7 @@
       "filename": "_242.pdf",
       "repository_path": "pdfs/2025/Included/_242.pdf",
       "title": "ScriptDoctor: Automatic Generation of PuzzleScript Games via Large Language Models and Tree Search",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_242.pdf",
+      "source_url": "https://doi.org/10.1109/cog64752.2025.11114269",
       "sha256": "c9c76e3c8121fffd188c02899c7b37779854aa5d7a0c80bf1b3d1268d72942c0",
       "pages": 5,
       "TA": [
@@ -4103,7 +4103,7 @@
       "filename": "_248.pdf",
       "repository_path": "pdfs/2025/Included/_248.pdf",
       "title": "Switch, Reason, and Revise: Enhancing Reasoning Capability of Video Game AI by Large Language Models",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_248.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2025.3630322",
       "sha256": "d26782a2cf6d75d76347fd2db924980eb9dcab23025d1649a9381a9ab2a5a16b",
       "pages": 17,
       "TA": [
@@ -4161,7 +4161,7 @@
       "filename": "__278.pdf",
       "repository_path": "pdfs/2025/Included/__278.pdf",
       "title": "A Survey on the Development of Human-Centered Artificial Agents for Fighting Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__278.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2025.3577552",
       "sha256": "1c8e2477868ad147ed79aa53dee2440cbaeaae3ddb07c96f96ce9d3187720d47",
       "pages": 20,
       "TA": [
@@ -4208,7 +4208,7 @@
       "filename": "_279.pdf",
       "repository_path": "pdfs/2025/Included/_279.pdf",
       "title": "Analyzing Enemy Behavior Difficulty: An Automated Framework Exploiting Behavior Trees",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_279.pdf",
+      "source_url": "https://doi.org/10.1109/gem66882.2025.11155666",
       "sha256": "f8f39ae7f4401e92726e656b27fd4c892445bf4c0849e95b2a109c38e0c72e15",
       "pages": 6,
       "TA": [
@@ -4258,7 +4258,7 @@
       "filename": "280.pdf",
       "repository_path": "pdfs/2025/Included/280.pdf",
       "title": "AntiCheatPT: A Transformer-Based Approach to Cheat Detection in Competitive Computer Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/280.pdf",
+      "source_url": "https://doi.org/10.1109/cog64752.2025.11114092",
       "sha256": "522177a4a13a27c2f6fae590636d5fdf250d0c53bf975d17d409765388a21ff7",
       "pages": 4,
       "TA": [
@@ -4310,7 +4310,7 @@
       "filename": "__286.pdf",
       "repository_path": "pdfs/2025/Included/__286.pdf",
       "title": "Generative AI in Procedural Content Generation for Computer Games: Key Contributions and Trends",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__286.pdf",
+      "source_url": "https://doi.org/10.1109/tensymp63728.2025.11144949",
       "sha256": "7eb52bbeedb4aa19d451eb17ca84678ce0a24c9cbca45ca711bbb75cb296a1ba",
       "pages": 8,
       "TA": [
@@ -4357,7 +4357,7 @@
       "filename": "__287.pdf",
       "repository_path": "pdfs/2025/Included/__287.pdf",
       "title": "Human-Like Bots for Tactical Shooters Using Compute-Efficient Sensors",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__287.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2025.3593919",
       "sha256": "10be8bbfc520b3179a7fcf6b7bd61fb965cac39a5c68b41351df518461d079cf",
       "pages": 14,
       "TA": [
@@ -4411,7 +4411,7 @@
       "filename": "__288.pdf",
       "repository_path": "pdfs/2025/Included/__288.pdf",
       "title": "Image-Based Video Game Asset Generation and Evaluation Using Deep Learning: A Systematic Review of Methods and Applications",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__288.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2024.3487054",
       "sha256": "bac6dc7af1b0a9dc44fc7d98df9a440547cb2d7985503dedcaa9bb274057cce3",
       "pages": 9,
       "TA": [
@@ -4462,7 +4462,7 @@
       "filename": "__290.pdf",
       "repository_path": "pdfs/2025/Included/__290.pdf",
       "title": "Integrating Temporal Event Prediction and Large Language Models for Automatic Commentary Generation in Video Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__290.pdf",
+      "source_url": "https://doi.org/10.3390/math13172738",
       "sha256": "5d5ee3a8518a85c806eb440c1a20deab89ac2e84dc4155d44385f14951ab69b3",
       "pages": 34,
       "TA": [
@@ -4520,7 +4520,7 @@
       "filename": "__294.pdf",
       "repository_path": "pdfs/2025/Included/__294.pdf",
       "title": "Puzzle-Level Generation with Simple-Tiled and Graph-Based Wave Function Collapse Algorithms",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__294.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2024.3368017",
       "sha256": "d0e2c8673f3c6ef7ccce138de55e1a9a7dde14801df834849db272cfe2b7f2b1",
       "pages": 10,
       "TA": [
@@ -4572,7 +4572,7 @@
       "filename": "_296.pdf",
       "repository_path": "pdfs/2025/Included/_296.pdf",
       "title": "Seamless Tutorial: Contextual State Transition Generation Based on Player Internal Knowledge",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_296.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2025.3596055",
       "sha256": "346e9f442964524e5cd188c8179c45eef4fa173de6c1c397fd9ac79a02de4731",
       "pages": 14,
       "TA": [
@@ -4631,7 +4631,7 @@
       "filename": "__298.pdf",
       "repository_path": "pdfs/2025/Included/__298.pdf",
       "title": "Emergence of Player Tactics by Expert-Guided Machine Learning: An Industry Tower Defence Case Study",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__298.pdf",
+      "source_url": "https://doi.org/10.1016/j.entcom.2025.100963",
       "sha256": "f12739ca3d0d4a9a583cf650ea7a90f3103c350f8c0430c2a8ac851761ecc5fd",
       "pages": 11,
       "TA": [
@@ -4683,7 +4683,7 @@
       "filename": "__299.pdf",
       "repository_path": "pdfs/2025/Included/__299.pdf",
       "title": "Leveraging Deep Reinforcement Learning for Dynamic NPC Behavior and Enhanced Player Experience in Unity3D",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__299.pdf",
+      "source_url": "https://doi.org/10.1016/j.entcom.2025.101007",
       "sha256": "c16bd636ab9378e4a4b5f473ec24d02cb50e79cf283ff57475eb0eb5d642e89b",
       "pages": 12,
       "TA": [
@@ -4735,7 +4735,7 @@
       "filename": "__300.pdf",
       "repository_path": "pdfs/2025/Included/__300.pdf",
       "title": "Verbal Harassment Detection in Online Games using Machine Learning Methods",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__300.pdf",
+      "source_url": "https://doi.org/10.1016/j.entcom.2025.101009",
       "sha256": "99e9ccee0c5dc72829c67c562e7711c70a94b878992e045d33475f4acb63e472",
       "pages": 6,
       "TA": [
@@ -4789,7 +4789,7 @@
       "filename": "__301.pdf",
       "repository_path": "pdfs/2025/Included/__301.pdf",
       "title": "Solutions for Dynamic Difficulty Adjustment in Digital Games: A Systematic Literature Review",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__301.pdf",
+      "source_url": "https://doi.org/10.1016/j.entcom.2025.101041",
       "sha256": "262ae8040eac1396f4190bb27c1e1256b824f0a6f2b6e421380c8c80fa09d977",
       "pages": 12,
       "TA": [
@@ -4837,7 +4837,7 @@
       "filename": "_304.pdf",
       "repository_path": "pdfs/2025/Included/_304.pdf",
       "title": "Development of a Visual Perception System for Game Agents in Video Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_304.pdf",
+      "source_url": "https://doi.org/10.3103/s0005105525700931",
       "sha256": "11455f9e131bc576a43669f6ccf24bd580faff869b51a6259e41a67d38ab3a5b",
       "pages": 10,
       "TA": [
@@ -4887,7 +4887,7 @@
       "filename": "__305.pdf",
       "repository_path": "pdfs/2025/Included/__305.pdf",
       "title": "Asking AI to Eat Its Own Cooking: Artificial Experience vs. Hypothetical Experience in Playtesting",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__305.pdf",
+      "source_url": "https://doi.org/10.1080/10447318.2025.2587239",
       "sha256": "a9bdc3a45e8ea92840b2b24993b096030147f4f2c55d5de24475790ffaac19b9",
       "pages": 19,
       "TA": [
@@ -4938,7 +4938,7 @@
       "filename": "__311.pdf",
       "repository_path": "pdfs/2025/Included/__311.pdf",
       "title": "Real-Time Player Engagement Measurement using Nonintrusive Game Telemetry",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__311.pdf",
+      "source_url": "https://doi.org/10.1109/ojim.2025.3555326",
       "sha256": "e5d94ec7892e9102dcf88236acbd4cda9f28ac2023e6e4282afa313df18a88ad",
       "pages": 16,
       "TA": [
@@ -4995,7 +4995,7 @@
       "filename": "313.pdf",
       "repository_path": "pdfs/2025/Included/313.pdf",
       "title": "A Generative AI Game Jam Case Study from October 2024",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/313.pdf",
+      "source_url": "https://doi.org/10.1109/cvprw67362.2025.00066",
       "sha256": "af265235010d505e340ce371cfb19bdebd60b9176df6844ac590191b1c9df6a9",
       "pages": 7,
       "TA": [
@@ -5042,7 +5042,7 @@
       "filename": "_326.pdf",
       "repository_path": "pdfs/2025/Included/_326.pdf",
       "title": "Using Planning for Automated Testing of Video Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_326.pdf",
+      "source_url": "https://doi.org/10.24963/ijcai.2025/1250",
       "sha256": "bda30ce882b1f0915551285db97c0d085f8feb03b9a6e342d7b9aecc3ee10fcf",
       "pages": 5,
       "TA": [
@@ -5088,7 +5088,7 @@
       "filename": "__330.pdf",
       "repository_path": "pdfs/2025/Included/__330.pdf",
       "title": "Across-Game Engagement Modelling via Few-Shot Learning",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/__330.pdf",
+      "source_url": "https://doi.org/10.1007/978-3-031-92387-6_27",
       "sha256": "0b052590c166b56c6604ca395916f398b93d6dfaa71a101d4b95966cb67ac827",
       "pages": 17,
       "TA": [
@@ -5141,7 +5141,7 @@
       "filename": "_332.pdf",
       "repository_path": "pdfs/2025/Included/_332.pdf",
       "title": "Emotionalyzer: Player's Facial Emotion Recognition ML Model for Video Game Testing Automation",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_332.pdf",
+      "source_url": "https://doi.org/10.5220/0013439400003929",
       "sha256": "fe1f6ac2429ad5b03df8539073582ff55495d79668d714a498fda2b256ff1c24",
       "pages": 7,
       "TA": [
@@ -5190,7 +5190,7 @@
       "filename": "_334.pdf",
       "repository_path": "pdfs/2025/Included/_334.pdf",
       "title": "Group Behavior Simulation in Multi-Character Interactions: Game Narrative Generation Algorithms Based on Social Proof Theory",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_334.pdf",
+      "source_url": "https://doi.org/10.59429/esp.v10i7.3866",
       "sha256": "2fb424e7642f4a40601482a044697221a99ffd62fbc6f60a7b577f34c9c545ef",
       "pages": 29,
       "TA": [
@@ -5247,7 +5247,7 @@
       "filename": "_3695992.pdf",
       "repository_path": "pdfs/2025/Included/_3695992.pdf",
       "title": "Automatic Identification of Game Stuttering via Gameplay Videos Analysis",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3695992.pdf",
+      "source_url": "https://doi.org/10.1145/3695992",
       "sha256": "0be446f170f955decc035f2eddf2b1872bac2392e136263b7c2b5f2b000ca13d",
       "pages": 30,
       "TA": [
@@ -5306,7 +5306,7 @@
       "filename": "_3705013.pdf",
       "repository_path": "pdfs/2025/Included/_3705013.pdf",
       "title": "A Comprehensive Model of Automated Evaluation of Difficulty in Platformer Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3705013.pdf",
+      "source_url": "https://doi.org/10.1145/3705013",
       "sha256": "a0ba66732ccdf11ccd41d0ec8b8463bff10347caedf892f717c53cc7b336d9bc",
       "pages": 29,
       "TA": [
@@ -5364,7 +5364,7 @@
       "filename": "3706598.3713162.pdf",
       "repository_path": "pdfs/2025/Included/3706598.3713162.pdf",
       "title": "Progression Balancing × Baldur's Gate 3: Insights, Terms and Tools for Multi-Dimensional Video Game Balance",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3713162.pdf",
+      "source_url": "https://doi.org/10.1145/3706598.3713162",
       "sha256": "226fad8ba7fc96fd652159ab45d7aa556f16ab7f4d290daf782ea52dd43aabc3",
       "pages": 13,
       "TA": [
@@ -5420,7 +5420,7 @@
       "filename": "3706598.3713576.pdf",
       "repository_path": "pdfs/2025/Included/3706598.3713576.pdf",
       "title": "Support Autonomy: Exploring Player Perspectives on AI-Supported Onboarding in Video Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3713576.pdf",
+      "source_url": "https://doi.org/10.1145/3706598.3713576",
       "sha256": "cb6337f66377297a27fbcf8d99419c411aa2477c40969c9365857896cbe60adf",
       "pages": 18,
       "TA": [
@@ -5473,7 +5473,7 @@
       "filename": "_3706598.3714233.pdf",
       "repository_path": "pdfs/2025/Included/_3706598.3714233.pdf",
       "title": "DreamGarden: A Designer Assistant for Growing Games from a Single Prompt",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3706598.3714233.pdf",
+      "source_url": "https://doi.org/10.1145/3706598.3714233",
       "sha256": "cc3763d3040e07fe3fd219b69f987dc7eee85e88dbecd09ea161c0f66026f2dc",
       "pages": 20,
       "TA": [
@@ -5529,7 +5529,7 @@
       "filename": "3706598.3714312.pdf",
       "repository_path": "pdfs/2025/Included/3706598.3714312.pdf",
       "title": "Dreamcrafter: Immersive Editing of 3D Radiance Fields Through Flexible, Generative Inputs and Outputs",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3706598.3714312.pdf",
+      "source_url": "https://doi.org/10.1145/3706598.3714312",
       "sha256": "9a96055bc8a91112b69c2d889aa8a1ecd6c541635a79dc4bb743c48547c62417",
       "pages": 14,
       "TA": [
@@ -5585,7 +5585,7 @@
       "filename": "_3709347.3743837.pdf",
       "repository_path": "pdfs/2025/Included/_3709347.3743837.pdf",
       "title": "The Many Challenges of Human-Like Agents in Virtual Game Environments",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3709347.3743837.pdf",
+      "source_url": "https://doi.org/10.65109/mdlb1176",
       "sha256": "7d7f7a6a068c64b8d71c059bb08445605a8c95216a57f18ad667cfbdd3c2d848",
       "pages": 11,
       "TA": [
@@ -5634,7 +5634,7 @@
       "filename": "_3719236.3719240.pdf",
       "repository_path": "pdfs/2025/Included/_3719236.3719240.pdf",
       "title": "Malinowski in the Age of AI: Can Large Language Models Create a Text Game Based on an Anthropological Classic?",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3719236.3719240.pdf",
+      "source_url": "https://doi.org/10.1145/3719236.3719240",
       "sha256": "aca17bfd4d9d4ec603b2e5bb3d26f394cb6ce355723a333233e1aa857cd5d893",
       "pages": 12,
       "TA": [
@@ -5689,7 +5689,7 @@
       "filename": "_3723498.3723796.pdf",
       "repository_path": "pdfs/2025/Included/_3723498.3723796.pdf",
       "title": "Towards a Celeste AI Framework: Agent-Free Automated 2D Level Generation for Multidirectional Platformers",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723796.pdf",
+      "source_url": "https://doi.org/10.1145/3723498.3723796",
       "sha256": "8595a4793ea6414fed3c4ac7b6ad8b75ad8e8b64bc6a037f2768d8b157499078",
       "pages": 15,
       "TA": [
@@ -5744,7 +5744,7 @@
       "filename": "_3723498.3723806.pdf",
       "repository_path": "pdfs/2025/Included/_3723498.3723806.pdf",
       "title": "Slice of Life: A Social Physics Game with Interactive Conversations using Symbolically Grounded LLM-Based Generative Dialogue",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723806.pdf",
+      "source_url": "https://doi.org/10.1145/3723498.3723806",
       "sha256": "4c0d6f7d6b5cd33b264a8ff9c8fda6a144d06522b8554fafcc16045623eb5324",
       "pages": 12,
       "TA": [
@@ -5792,7 +5792,7 @@
       "filename": "_3723498.3723840.pdf",
       "repository_path": "pdfs/2025/Included/_3723498.3723840.pdf",
       "title": "Constraint Is All You Need: Optimization-Based 3D Level Generation with LLMs",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3723498.3723840.pdf",
+      "source_url": "https://doi.org/10.1145/3723498.3723840",
       "sha256": "aef463341eab1e5b57e1ccd8c6395f48f366f428698028b75aaf6e68c616bd2c",
       "pages": 14,
       "TA": [
@@ -5845,7 +5845,7 @@
       "filename": "3743049.3743070.pdf",
       "repository_path": "pdfs/2025/Included/3743049.3743070.pdf",
       "title": "Towards Adaptive Difficulty and Personalized Player Experience: A Data-Driven Approach Combining Game Analytics, Sensor Data, and Personality Traits",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3743049.3743070.pdf",
+      "source_url": "https://doi.org/10.1145/3743049.3743070",
       "sha256": "f0d4dd4f1745f37c2887184b1df11392ae39c5ef3bba7997882d865dcfe8c7e0",
       "pages": 19,
       "TA": [
@@ -5895,7 +5895,7 @@
       "filename": "3744736.3749354.pdf",
       "repository_path": "pdfs/2025/Included/3744736.3749354.pdf",
       "title": "GRAB: Griefing Recognition via Anomaly Behavior Detection",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3744736.3749354.pdf",
+      "source_url": "https://doi.org/10.1145/3744736.3749354",
       "sha256": "51a2dfbdc43606bbe375657da41f2c783f5fc560573c0381318cdacf3fc0bd42",
       "pages": 7,
       "TA": [
@@ -5948,7 +5948,7 @@
       "filename": "_3748612.pdf",
       "repository_path": "pdfs/2025/Included/_3748612.pdf",
       "title": "Democratizing Game Modding with GenAI: A Case Study of StarCharM, a Stardew Valley Character Maker",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3748612.pdf",
+      "source_url": "https://doi.org/10.1145/3748612",
       "sha256": "06b9fdd9a7f86cfdaa5a80589c5c03d4dbdf611e9171600ca4f2d8dafb894845",
       "pages": 36,
       "TA": [
@@ -6006,7 +6006,7 @@
       "filename": "3749012.3749054.pdf",
       "repository_path": "pdfs/2025/Included/3749012.3749054.pdf",
       "title": "AI-Driven NPCs Enhancing Player Challenges and Skill Development in Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3749012.3749054.pdf",
+      "source_url": "https://doi.org/10.1145/3749012.3749054",
       "sha256": "607900cde0c6d1d70d98282841f431479003d7efd7ebd0fceb09795acc87e584",
       "pages": 7,
       "TA": [
@@ -6056,7 +6056,7 @@
       "filename": "_3759914.pdf",
       "repository_path": "pdfs/2025/Included/_3759914.pdf",
       "title": "Boosting Mixed-Initiative Co-Creativity in Game Design: A Tutorial",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3759914.pdf",
+      "source_url": "https://doi.org/10.1145/3759914",
       "sha256": "66477c634405fba8b295cfd40182e9d6f7de8efd5ef87d9184470ef63a4d15e5",
       "pages": 37,
       "TA": [
@@ -6108,7 +6108,7 @@
       "filename": "3770445.3770463.pdf",
       "repository_path": "pdfs/2025/Included/3770445.3770463.pdf",
       "title": "Generative AI for Emotional and Cultural Engagement in Interactive Games",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/3770445.3770463.pdf",
+      "source_url": "https://doi.org/10.1145/3770445.3770463",
       "sha256": "502eed076368ab9d9176e2b98d7890b11aa30f0b3d25b652c4ce907af41afec9",
       "pages": 7,
       "TA": [
@@ -6163,7 +6163,7 @@
       "filename": "_3772726.3772850.pdf",
       "repository_path": "pdfs/2025/Included/_3772726.3772850.pdf",
       "title": "Remaking Game Art Based on Deep Learning",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3772726.3772850.pdf",
+      "source_url": "https://doi.org/10.1145/3772726.3772850",
       "sha256": "f729edcb146684d72f0d02e7876ccbd9d06436d715a57a6eec55b7187b27c8c7",
       "pages": 6,
       "TA": [
@@ -6213,7 +6213,7 @@
       "filename": "_3773365.3773548.pdf",
       "repository_path": "pdfs/2025/Included/_3773365.3773548.pdf",
       "title": "The Use of Artificial Intelligence Technology in Game Development",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3773365.3773548.pdf",
+      "source_url": "https://doi.org/10.1145/3773365.3773548",
       "sha256": "0d59f6d24b49ccf74a22479db6868b419f7ab59062e99a06304a4923e17eb315",
       "pages": 7,
       "TA": [
@@ -6258,7 +6258,7 @@
       "filename": "_3777730.3777806.pdf",
       "repository_path": "pdfs/2025/Included/_3777730.3777806.pdf",
       "title": "Exploring Technological Pathways for Game Intelligence Paradigms of Dynamic Content Generation and Adaptive Interaction Based on an AI Fusion Framework",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3777730.3777806.pdf",
+      "source_url": "https://doi.org/10.1145/3777730.3777806",
       "sha256": "ed2fa2193751f049c00cabe015ab62a7b9d940dafc53508e03fb490104384a8c",
       "pages": 7,
       "TA": [
@@ -6306,7 +6306,7 @@
       "filename": "_3777730.3777843.pdf",
       "repository_path": "pdfs/2025/Included/_3777730.3777843.pdf",
       "title": "Generative AI in Game Development: A Bibliometric Study with an Auditable Computing Workflow",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/_3777730.3777843.pdf",
+      "source_url": "https://doi.org/10.1145/3777730.3777843",
       "sha256": "f567dafe30681a203d83766b6cd83e3d64f4c75d1d752465fa9e567e5ec580c5",
       "pages": 16,
       "TA": [
@@ -6354,7 +6354,7 @@
       "filename": "A_Systematic_Review_of_Generative_AI_on_Game_Character_Creation_Applications_Challenges_and_Future_Trends.pdf",
       "repository_path": "pdfs/2025/Included/A_Systematic_Review_of_Generative_AI_on_Game_Character_Creation_Applications_Challenges_and_Future_Trends.pdf",
       "title": "A Systematic Review of Generative AI on Game Character Creation: Applications, Challenges, and Future Trends",
-      "source_url": "https://raw.githubusercontent.com/cvidalmsu/scoping-review-videogames-ai/main/pdfs/2025/Included/A_Systematic_Review_of_Generative_AI_on_Game_Character_Creation_Applications_Challenges_and_Future_Trends.pdf",
+      "source_url": "https://doi.org/10.1109/tg.2025.3564869",
       "sha256": "69bdec60dc080cc6023d0aec89b1dac24a59f63e34f1c781e845f82d4bfde3eb",
       "pages": 15,
       "TA": [
