@@ -1,0 +1,42 @@
+[
+  {
+    "study_id": "S080",
+    "reviewed_reference": "100",
+    "record_id": "X034",
+    "decision": "EXCLUDED",
+    "criterion": "E2",
+    "reason": "General character animation; video-game production is a proposed future application.",
+    "ratification": "Joint decision of the three manuscript authors, confirmed by the corresponding user.",
+    "independent_ratings": "Not established by this ratification"
+  },
+  {
+    "study_id": "S082",
+    "reviewed_reference": "102",
+    "record_id": "X035",
+    "decision": "EXCLUDED",
+    "criterion": "E2",
+    "reason": "Gameplay reasoning and novice guidance without an explicit development-support contribution.",
+    "ratification": "Joint decision of the three manuscript authors, confirmed by the corresponding user.",
+    "independent_ratings": "Not established by this ratification"
+  },
+  {
+    "study_id": "S089",
+    "reviewed_reference": "109",
+    "record_id": "X036",
+    "decision": "EXCLUDED",
+    "criterion": "E2",
+    "reason": "Live commentary for viewers without an explicit game-development workflow.",
+    "ratification": "Joint decision of the three manuscript authors, confirmed by the corresponding user.",
+    "independent_ratings": "Not established by this ratification"
+  },
+  {
+    "study_id": "S090",
+    "reviewed_reference": "110",
+    "record_id": "S090",
+    "decision": "INCLUDED",
+    "criterion": "E2 satisfied",
+    "reason": "Procedural puzzle-level generation directly supports game design.",
+    "ratification": "Joint decision of the three manuscript authors, confirmed by the corresponding user.",
+    "independent_ratings": "Not established by this ratification"
+  }
+]
