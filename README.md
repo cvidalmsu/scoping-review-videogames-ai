@@ -15,6 +15,7 @@ The revised corpus contains **125 publications**: 64 in the initial retrieval ph
 - `Supplementary_Data/screening_decisions.csv`: human-readable version of the 161-file final-disposition ledger; includes coding fields for the 125 retained studies.
 - `Supplementary_Data/correspondencias_historicas.csv`: links inherited labels to the actual source file where the link could be verified; old codes and ratings are not transferred.
 - `Supplementary_Data/anotaciones_documentales/`: source-linked annotation records.
+- `scripts/verify_dataset.py`: checks consistency of the corpus and coded matrix.
 - `docs/consistency_audit.md`: arithmetic reconciliation, table checks, and limits of the decision record.
 
 No source PDFs are distributed in this repository. The source_url field points to a DOI or a publisher-hosted source. S020 links to the arXiv preprint DOI. For S010, S028 and S056 no DOI was found in the searches, so the official CEUR paper links are provided. The Supplementary_Data/publication_links.csv file records the link type.
@@ -34,3 +35,11 @@ The initial database search is recorded as early March 2026 (exact day unavailab
 ## Public record identifiers
 
 Public record IDs use S for included publications, X for full-text exclusions and D for duplicate copies. D004 and D005 refer to screening-stage duplicates. Local archive filenames are not displayed in the manuscript.
+
+## Verification
+
+From the repository root, run `python3 scripts/verify_dataset.py`.
+
+## Repository coordination
+
+The lead author coordinates repository maintenance with support from the coauthors.

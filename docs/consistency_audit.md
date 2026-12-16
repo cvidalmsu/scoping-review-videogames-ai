@@ -47,7 +47,7 @@ La carta contiene 23 respuestas con la preocupación resumida, la acción inform
 
 ## Verificación del repositorio
 
-Desde la raíz del repositorio, ejecutar `python3 verify_dataset.py`. El resultado esperado es `PASS`. El script contrasta los recuentos y las matrices del conjunto de datos. La verificación del manuscrito se realiza por separado con sus archivos de entrega.
+Desde la raíz del repositorio, ejecutar `python3 scripts/verify_dataset.py`. El resultado esperado es `PASS`. El script contrasta los recuentos y las matrices del conjunto de datos. La verificación del manuscrito se realiza por separado con sus archivos de entrega.
 
 ## Public source links
 
