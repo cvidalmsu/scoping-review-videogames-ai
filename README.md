@@ -1,186 +1,28 @@
-# Scoping Review: AI-Assisted Tools in the Video Game Development Process
+# Revised dataset for the IEEE Access scoping review
 
-This repository contains the dataset, reference files, and supporting materials for the scoping literature review titled:
+This folder contains the reconciled dataset for **AI-Assisted Tools in the Video Game Development Process: A Scoping Review (2020–2025)**. It replaces the earlier 135-publication version described in the repository’s previous README.
 
-**“AI-Assisted Tools in the Video Game Development Process: A Scoping Literature Review”**
+## Final corpus and flow
 
----
+The revised corpus contains **125 publications**: 64 in the initial retrieval phase and 61 in the 2025 update. There were 697 identified records, 293 deduplication removals, 404 screened records, 254 historical title/abstract exclusions, and two screening-stage duplicate copies. During revision, 26 records were reopened (14 retained and 12 excluded), leaving 228 net screening exclusions and 174 reports sought. Thirteen were not retrieved; 161 full texts were assessed, with 33 exclusions and three duplicate full-text versions. The final set is 125 unique publications.
 
-## 📊 Overview
+## Files
 
-This study systematically analyzes research published between **2020 and 2025**, identifying how artificial intelligence (AI) is applied to support different stages of the video game development process.
+- `Supplementary_Data/corpus_y_appraisal_documental.csv`: one row per included publication, with source-linked codes, Q1–Q5 values, rationale, source URL, checksum, and assessment provenance.
+- `Supplementary_Data/corpus_reconciliado.json`: structured 125-publication matrix and recalculated metrics.
+- `Supplementary_Data/metricas_recalculadas.json`: marginal counts, cross-dimensional tables, and appraisal summaries.
+- `Supplementary_Data/registro_fuentes.json`: source and final disposition records for all 161 full-text reports.
+- `REGISTRO_DECISIONES_FINALES_161.csv`: human-readable version of the 161-file final-disposition ledger; includes coding fields for the 125 retained studies.
+- `Supplementary_Data/correspondencias_historicas.csv`: links inherited labels to the actual source file where the link could be verified; old codes and ratings are not transferred.
+- `Supplementary_Data/anotaciones_documentales/`: source-linked annotation records.
+- `AUDITORIA_COHERENCIA.md`: arithmetic reconciliation, table checks, and limits of the decision record.
 
-A total of **135 studies** were included after a rigorous multi-stage screening process based on **PRISMA-ScR guidelines**.
+Source PDFs are not redistributed in this update folder. Source paths, URLs, page counts, and SHA-256 hashes are provided for traceability. Check publisher permissions before mirroring full-text files.
 
----
+## Coding and reviewer provenance
 
-## 📁 Repository Structure
+The original title/abstract screening and first-pass coding were carried out by the three-member research team, which discussed differences. The surviving files do not preserve a complete record of independent, pre-discussion human decisions per item. The 161-file ledger records final dispositions, not independent votes. The current source-linked reconstruction and Q1–Q5 appraisal are a single AI-assisted documentary assessment set using OpenAI ChatGPT; they are not duplicate human ratings. No inter-rater coefficient is claimed. This limitation is also disclosed in the manuscript.
 
-### `/data`
-Structured datasets organized by **time period**:
+## Scope of interpretation
 
-#### `/data/2020-2024`
-Original dataset used in the primary study:
-
-- `ScopingReview.xlsx` → Master dataset (screening + coding)
-- `Articulos_SCOPING_sin_duplicados.xlsx` → Deduplicated records
-- `ACM_export.csv`
-- `IEEE_export.csv`
-- `SCOPUS_export.csv`
-- `WOS_export.csv`
-
-#### `/data/2025`
-Extended dataset for the update:
-
-- `All Articles.xlsx` → Aggregated dataset for 2025
-- `ACM.xlsx`
-- `IEEE.xlsx`
-- `SCOPUS.xlsx`
-- `WOS.xlsx`
-
-This separation enables:
-
-- Clear distinction between **original review (2020–2024)** and **update (2025)**
-- Temporal analysis of AI trends in game development
-- Full reproducibility of the data collection process
-
----
-
-### `/pdfs`
-Full-text articles organized by **year range and inclusion decision**:
-
-#### `/pdfs/2020-2024`
-- `/Included` → Studies included in the review
-- `/Excluded` → Studies excluded after full-text screening
-
-#### `/pdfs/2025`
-- `/Included` → Studies included in the update
-- `/Excluded` → Studies excluded after full-text screening
-
----
-
-### `/bib`
-Bibliographic data:
-
-- `references.bib` → BibTeX file used in the manuscript
-
----
-
-## 🧪 Review Scope
-
-This scoping review maps the use of AI across the **video game development lifecycle**, including:
-
-- Procedural Content Generation (PCG)
-- Level and environment design
-- Narrative generation and dialogue systems
-- Non-Player Character (NPC) behavior modeling
-- Automated playtesting and QA
-- Human–AI co-creative design tools
-- Generative AI and Large Language Models (LLMs)
-
----
-
-## 📜 Inclusion Criteria
-
-Studies were included if they:
-
-- Focus on AI-assisted tools or methods **applied to game development**
-- Present a **technical implementation, framework, or system**
-- Were published between **2020 and 2025**
-- Include **evaluation, validation, or practical application**
-
----
-
-## ❌ Exclusion Criteria
-
-Studies were excluded if they:
-
-- Focus exclusively on **serious games, education, or simulation** (without development focus)
-- Lack **technical or methodological contribution**
-- Do not include **evaluation or validation**
-- Are inaccessible or incomplete
-
----
-
-## 🔍 Methodology
-
-The review follows the **PRISMA-ScR framework**, including:
-
-1. Identification of studies across multiple databases
-2. Removal of duplicates
-3. Title and abstract screening
-4. Full-text eligibility assessment
-5. Data extraction and coding
-
----
-
-## 📈 Data Coding Dimensions
-
-Each study was classified according to five analytical dimensions:
-
-- **Technical Aspect (TA)**
-- **Methodological Design (MD)**
-- **Application Domain (AD)**
-- **Validation Approach (VA)**
-- **Reported Contributions (RC)**
-
----
-
-## ♻️ Reproducibility
-
-This repository ensures full reproducibility by providing:
-
-- Raw database exports
-- Deduplicated datasets
-- Screening decisions (included/excluded)
-- Full-text articles (when legally distributable)
-- Coding schema and final dataset
-
----
-
-## 📌 Notes on Dataset Expansion
-
-The repository explicitly distinguishes between:
-
-- **Initial dataset (2020–2024)**
-- **Extended dataset (2025)**
-
-This allows:
-
-- Replication of the original study
-- Longitudinal analysis of trends
-- Future extensions of the dataset
-
----
-
-## 👨‍🔬 Authors
-
-**Dr. Cristian Vidal-Silva**  
-University of Talca, Chile  
-📧 cvidal@utalca.cl  
-
-**Dr. Nicolás Barriga**  
-University of Talca, Chile  
-📧 nbarriga@utalca.cl  
-
-**Dr. Felipe Besoaín**  
-University of Talca, Chile  
-📧 fbesoain@utalca.cl  
-
----
-
-## 📄 License
-
-This repository is intended for **academic and non-commercial use only**.
-
-Full-text PDFs are shared only when permitted by publisher policies.  
-Please contact the authors for reuse permissions.
-
----
-
-## ⭐ Citation
-
-If you use this dataset, please cite:
-
-> Vidal-Silva, C., Barriga, N., Besoaín, F.  
-> *AI-Assisted Tools in the Video Game Development Process: A Scoping Literature Review*
+The initial database search is recorded as early March 2026 (exact day unavailable); the update is dated April 11, 2026. The phase counts describe retrieval phases and do not estimate annual publication trends. Validation codes refer to evidence reported in each source publication and do not imply a shared benchmark, a replicated result, or production readiness. Eleven pure secondary syntheses are distinguished from original studies for validation denominators and Q3 applicability.
