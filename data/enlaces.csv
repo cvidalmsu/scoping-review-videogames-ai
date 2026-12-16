@@ -1,4 +1,4 @@
-study_id,title,url,link_type,verification
+﻿study_id,title,url,link_type,verification
 S001,A Critical Evaluation of Procedural Content Generation Approaches for Digital Twins,https://doi.org/10.1155/2022/5629645,publisher_doi,Crossref title match
 S002,AI-Powered Game Design: Experts Employing ChatGPT in the Game Design Process,https://doi.org/10.55549/epstem.1406194,publisher_doi,Crossref title match
 S003,A Multifaceted Surrogate Model for Search-Based Procedural Content Generation,https://doi.org/10.1109/tg.2019.2931044,publisher_doi,Crossref title match
@@ -78,16 +78,13 @@ S076,NPC Behavior in Games Using Unity ML-Agents: A Reinforcement Learning Appro
 S077,Procedural Game Content Generation using Machine Learning,https://doi.org/10.1109/ginotech63460.2025.11076961,publisher_doi,Crossref title match
 S078,Radial-Layered Procedural Dungeon Generation,https://doi.org/10.1109/iccmc65190.2025.11140898,publisher_doi,Crossref title match
 S079,"Procedural Game Level Generation with GANs: Potential, Weaknesses, and Unresolved Challenges in the Literature",https://doi.org/10.1007/s11042-025-20612-9,publisher_doi,Crossref title match
-S080,Enhancing Character Animation Realism with Generative Adversarial Networks (GANs): A Comparative Method Study,https://doi.org/10.1007/s44163-025-00501-8,publisher_doi,Crossref title match
 S081,ScriptDoctor: Automatic Generation of PuzzleScript Games via Large Language Models and Tree Search,https://doi.org/10.1109/cog64752.2025.11114269,publisher_doi,Crossref title match
-S082,"Switch, Reason, and Revise: Enhancing Reasoning Capability of Video Game AI by Large Language Models",https://doi.org/10.1109/tg.2025.3630322,publisher_doi,Crossref title match
 S083,A Survey on the Development of Human-Centered Artificial Agents for Fighting Games,https://doi.org/10.1109/tg.2025.3577552,publisher_doi,Crossref title match
 S084,Analyzing Enemy Behavior Difficulty: An Automated Framework Exploiting Behavior Trees,https://doi.org/10.1109/gem66882.2025.11155666,publisher_doi,Crossref title match
 S085,AntiCheatPT: A Transformer-Based Approach to Cheat Detection in Competitive Computer Games,https://doi.org/10.1109/cog64752.2025.11114092,publisher_doi,Crossref title match
 S086,Generative AI in Procedural Content Generation for Computer Games: Key Contributions and Trends,https://doi.org/10.1109/tensymp63728.2025.11144949,publisher_doi,Crossref title match
 S087,Human-Like Bots for Tactical Shooters Using Compute-Efficient Sensors,https://doi.org/10.1109/tg.2025.3593919,publisher_doi,Crossref title match
 S088,Image-Based Video Game Asset Generation and Evaluation Using Deep Learning: A Systematic Review of Methods and Applications,https://doi.org/10.1109/tg.2024.3487054,publisher_doi,Crossref title match
-S089,Integrating Temporal Event Prediction and Large Language Models for Automatic Commentary Generation in Video Games,https://doi.org/10.3390/math13172738,publisher_doi,Crossref title match
 S090,Puzzle-Level Generation with Simple-Tiled and Graph-Based Wave Function Collapse Algorithms,https://doi.org/10.1109/tg.2024.3368017,publisher_doi,Crossref title match
 S091,Seamless Tutorial: Contextual State Transition Generation Based on Player Internal Knowledge,https://doi.org/10.1109/tg.2025.3596055,publisher_doi,Crossref title match
 S092,Emergence of Player Tactics by Expert-Guided Machine Learning: An Industry Tower Defence Case Study,https://doi.org/10.1016/j.entcom.2025.100963,publisher_doi,Crossref title match
