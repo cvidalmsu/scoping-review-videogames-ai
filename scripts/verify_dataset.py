@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 from pathlib import Path
 import csv, json, collections
-root=Path(__file__).resolve().parent
+root=Path(__file__).resolve().parents[1]
 D=root/'Supplementary_Data'
 ledger=json.loads((D/'registro_fuentes.json').read_text(encoding='utf-8'))
 corpus=json.loads((D/'corpus_reconciliado.json').read_text(encoding='utf-8'))['records']
