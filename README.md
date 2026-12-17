@@ -23,9 +23,10 @@ The 40 archive exclusions carry 41 criterion assignments. Historical title/abstr
 | data/cruce_bibliografico.csv | Crosswalk for historical references [95]–[123] |
 | data/verificacion_huellas_archivo.csv | Recorded and recalculated archive checksums from the documentary audit |
 | data/nota_cotejo_documental.md | Scope and limits of the identity checks |
-| data/ratificacion_autores.json | Author confirmations recorded in the decision ledger |
+| data/ratificacion_autores.json | Recorded confirmations of specific decisions, without individual score vectors |
+| data/alcance_evaluacion_conjunta.md | Scope of the reported joint review and limits of the consolidated appraisal |
 
-Codes may overlap. Q3 marked NA is inapplicable and is not a zero. The 107 complete appraisals comprise 100 High and seven Moderate; 12 records are unclassified. These categories describe documentary reporting and do not establish risk of bias or independent inter-rater agreement. The consolidated documentary assessment was AI-assisted and reviewed by the authors. Individual pre-discussion scores are unavailable. S126 has no archived-file checksum.
+Codes may overlap. Q3 marked NA is inapplicable and is not a zero. The 107 complete appraisals comprise 100 High and seven Moderate; 12 records are unclassified. These categories describe documentary reporting and do not establish risk of bias or independent inter-rater agreement. The documentary assessment was AI-assisted. The authors report reviewing selection and coding decisions and discussing discrepancies as a team. The ledger contains consolidated judgments, not three independent Q1–Q5 score vectors. Complete individual pre-discussion scores and item-level disagreement histories are unavailable, so no inter-rater coefficient is reported. S126 has no archived-file checksum. See [the joint-review scope note](data/alcance_evaluacion_conjunta.md).
 
 The source PDFs are not redistributed. Checksums identify the assessed archive copies, which may differ from versions reached through publisher links. Study identifiers are stable and gaps are intentional.
 
