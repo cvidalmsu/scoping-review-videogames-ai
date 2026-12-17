@@ -48,3 +48,15 @@ The supplementary mapping uses the recorded rationales for all 119 publications 
 A zero indicates no explicit support in the evidence checked, not absence in the publication. S037 shares two authors with this review. Its exclusion from the sensitivity check leaves 118 records without a documented modular-architecture example in this mapping. The original eligible corpus remains 119.
 
 The new indicator assignments were prepared with AI assistance and await author verification. Previous confirmations in ratificacion_autores.json do not cover these new assignments.
+
+## Search strategies and manual update
+
+The initial search targeted 2020–2024. The authors confirm April 2026 as the consultation month and full-year coverage for the manual 2025 update. The manuscript reports database-specific forms confirmed by the authors as strategies used in the review. The earlier manuscript presented one general expression.
+
+| File | Contents |
+|---|---|
+| data/busquedas_estrategias_reportadas.json | Transcription of the reported forms and their provenance and limits |
+| data/inventario_hojas_2025.csv | Available workbook sheets, recorded decisions, hashes and file properties |
+| data/README_busquedas.md | Scope of the search documentation and manual update |
+
+The Scopus form includes 2025 in its year limits. The other forms do not show year filters. Original exports and complete execution logs by database are unavailable. The workbooks do not establish that each form was rerun unchanged in the manual update. The aggregate workbook overlaps the database-labelled workbooks. Workbook rows are not query hit counts, and file properties do not establish execution dates. The historical PRISMA counts and the 119-publication corpus are unchanged.
