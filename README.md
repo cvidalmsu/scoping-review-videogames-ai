@@ -74,3 +74,7 @@ The full descriptive corpus has 119 publications. It comprises 105 primary or co
 | data/README_denominadores.md | Eligibility rationale, scope and limitations |
 
 The underlying studies cited in reviews were not deduplicated or pooled. Archive groups, publication-year groups and conditional cross-tabulations retain their own denominators.
+
+## Scope of engineering and industrial evidence
+
+The five-dimensional map describes reported approaches, evaluation and contributions. It does not estimate proximity to production readiness, scalability, maintainability or industry-wide adoption. The practice indicators are based on recorded rationales and five targeted full-text cases, with the remaining 114 not re-extracted in full. See [the evidence scope note](data/alcance_madurez_industrial.md) for counts, sensitivity and limitations.
