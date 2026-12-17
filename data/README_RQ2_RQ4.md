@@ -1,22 +1,26 @@
-# RQ2 and RQ4 evidence mapping
+# RQ2 and RQ4 documentary reassessment
 
-The mapping covers the recorded documentary rationales for all 119 publications in corpus.csv. Targeted full-text extraction supplements five cases: S028, S037, S090, S092 and S100. The other 114 publications were not newly extracted in full for these indicators.
+The mapping covers the recorded rationales for all 119 publications. Five cases (S028, S037, S090, S092, S100) received targeted full-text checks. Four copies match the archive hashes. S092 matches by title and DOI but the available copy has a different hash. Five further records received limited checks. S042 uses the authors’ abstract in the university record, S065 the author's related thesis abstract and the recorded conference rationale, and S052, S096 and S102 selected published passages. The remaining 109 records use recorded rationales alone. No new full-text extraction was performed for these 114 records.
 
-## Files
+## Decision register
 
-- matriz_RQ2_RQ4.csv contains one row per publication, the evidence scope, indicators, existing V1–V4 codes, source link and rationale.
-- evidencia_RQ2_RQ4.csv lists the supporting rationale or targeted extraction note for each positive indicator.
-- metricas_RQ2_RQ4.json contains counts, study IDs and a sensitivity check excluding S037.
-- generar_matriz_RQ2_RQ4.py regenerates these files from corpus.csv and the recorded indicator assignments. It checks IDs and calculates counts; it does not independently validate interpretations.
+registro_revision_RQ2_RQ4.csv contains 952 documentary decisions, eight indicators for each of 119 publications. A 1 means explicit support under the rule. A 0 means the checked evidence did not establish the indicator. It does not establish absence in the publication. Join study_id to corpus.csv for the original recorded rationale. Supplementary URLs identify the additional sources where used.
+
+The reassessment added S042 and S065 to P1. S042 was removed from O2 because the recorded project execution times do not establish the computation time of the tool or algorithm. The related source abstract does not resolve that distinction. The sensitivity analysis excludes S037 from the denominator and indicators.
 
 ## Rules
 
-P1 marks explicit engine-based implementation or integration. P2 marks explicit modular software architecture. P3 marks automated test generation or playtesting. P4 marks industry or domain-expert input into development or analysis. Indicators overlap.
+- P1 requires an explicit implementation or integration of the AI-assisted tool in a game engine. A platform name alone is insufficient.
+- P2 requires an explicit modular software architecture. Specialized submodules alone are insufficient.
+- P3 requires automated test generation or agent playtesting as a tool contribution. Testing the research prototype itself does not qualify.
+- P4 requires industry or domain-expert input to development or analysis. Participation only in usability evaluation does not qualify.
+- O1 records reported human task time. O2 records tool or algorithm computation time or processor load. O3 and O4 describe perceived or proposed savings in the five targeted cases. These two indicators are illustrative, not exhaustive.
 
-O1 marks reported human task time. O2 marks computational time or processor load. O3 and O4 identify perceived time savings and proposed scripting-effort savings in the targeted cases. They are illustrative, not a census of all benefits.
+## Files
 
-A zero means the evidence checked did not explicitly support the indicator under these rules. It does not demonstrate absence in the publication. V1–V4 describe evaluation types and do not by themselves establish benefits.
+- matriz_RQ2_RQ4.csv contains the publication-level indicators and evidence scope.
+- evidencia_RQ2_RQ4.csv lists the basis for positive indicators.
+- metricas_RQ2_RQ4.json reports counts and the S037 sensitivity check.
+- generar_matriz_RQ2_RQ4.py rebuilds the outputs from the decision register and corpus.csv.
 
-S037 was coauthored by Cristian Vidal-Silva and Nicolas A. Barriga, authors of this review. The purposive selection may introduce bias. The sensitivity check excludes S037 from the counts while retaining it in the eligible corpus.
-
-The new assignments were prepared with AI assistance from recorded rationales and targeted checks. Author verification of these new assignments remains pending. Earlier author confirmations do not establish ratification of these indicators.
+The reassessment used AI assistance. It does not establish independent human agreement or a full-text review of the entire corpus. S037 was coauthored by two authors of this review, which may affect the purposive selection of cases.
