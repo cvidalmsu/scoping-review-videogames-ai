@@ -1,0 +1,41 @@
+{
+  "description": "Author-reported forms in the manuscript; not original execution logs.",
+  "consultation_month": "2026-04",
+  "consultation_month_basis": "Author confirmation; exact dates by database unavailable",
+  "initial_target": "2020–2024",
+  "manual_update_target": "2025-01-01 to 2025-12-31",
+  "manual_update_basis": "Author confirmation of coverage and available screening workbooks",
+  "limitations": [
+    "Original database exports and complete execution logs unavailable",
+    "No verified per-execution dates, filters or hit counts",
+    "No evidence that each form was rerun unchanged during the manual update",
+    "The Scopus form includes 2025; other forms display no year filter",
+    "Query syntax has not been independently validated as executable"
+  ],
+  "strategies": [
+    {
+      "database": "Scopus",
+      "reported_form": "TITLE-ABS-KEY((\"artificial intelligence\" OR \"AI-assisted\" OR \"generative AI\" OR GenAI OR \"large language model*\" OR LLM OR \"LLM-based\" OR ChatGPT OR GPT OR \"machine learning\" OR \"deep learning\" OR \"reinforcement learning\" OR \"procedural content generation\" OR PCG OR \"mixed-initiative\" OR \"co-creative\" OR \"co-creation\") AND (\"video game development\" OR \"game development\" OR videogame* OR \"video game*\" OR game OR \"interactive entertainment\" OR \"entertainment software\") AND (tool* OR editor* OR assistant* OR system* OR framework* OR pipeline* OR prototype* OR workflow*) AND (\"content generation\" OR \"level generation\" OR \"asset generation\" OR \"dialogue generation\" OR \"narrative design\" OR testing OR debugging OR balancing OR automation)) AND PUBYEAR > 2019 AND PUBYEAR < 2026",
+      "boolean_blocks": 4,
+      "year_filter_displayed": true
+    },
+    {
+      "database": "Web of Science",
+      "reported_form": "TS=((\"artificial intelligence\" OR \"AI-assisted\" OR \"generative AI\" OR GenAI OR \"large language model*\" OR LLM OR \"LLM-based\" OR ChatGPT OR GPT OR \"machine learning\" OR \"deep learning\" OR \"reinforcement learning\" OR \"procedural content generation\" OR PCG OR \"mixed-initiative\" OR \"co-creative\" OR \"co-creation\") AND (\"video game development\" OR \"game development\" OR videogame* OR \"video game*\" OR game OR \"interactive entertainment\" OR \"entertainment software\") AND (tool* OR editor* OR assistant* OR system* OR framework* OR pipeline* OR prototype* OR workflow*) AND (\"content generation\" OR \"level generation\" OR \"asset generation\" OR \"dialogue generation\" OR \"narrative design\" OR testing OR debugging OR balancing OR automation))",
+      "boolean_blocks": 4,
+      "year_filter_displayed": false
+    },
+    {
+      "database": "IEEE Xplore",
+      "reported_form": "(\"All Metadata\":(\"artificial intelligence\" OR \"AI-assisted\" OR \"generative AI\" OR \"large language model\" OR LLM OR \"LLM-based\" OR ChatGPT OR GPT OR \"machine learning\" OR \"deep learning\" OR \"reinforcement learning\" OR \"procedural content generation\" OR PCG OR \"mixed-initiative\" OR \"co-creative\" OR \"co-creation\") AND \"All Metadata\":(\"video game development\" OR \"game development\" OR videogame OR \"video game\" OR game OR \"interactive entertainment\" OR \"entertainment software\") AND \"All Metadata\":(tool OR editor OR assistant OR system OR framework OR pipeline OR prototype OR workflow))",
+      "boolean_blocks": 3,
+      "year_filter_displayed": false
+    },
+    {
+      "database": "ACM Digital Library",
+      "reported_form": "(\"artificial intelligence\" OR \"AI-assisted\" OR \"generative AI\" OR \"large language model\" OR LLM OR \"LLM-based\" OR ChatGPT OR GPT OR \"machine learning\" OR \"deep learning\" OR \"reinforcement learning\" OR \"procedural content generation\" OR PCG OR \"mixed-initiative\" OR \"co-creative\" OR \"co-creation\") AND (\"video game development\" OR \"game development\" OR videogame OR \"video game\" OR game OR \"interactive entertainment\" OR \"entertainment software\") AND (tool OR editor OR assistant OR system OR framework OR pipeline OR prototype OR workflow)",
+      "boolean_blocks": 3,
+      "year_filter_displayed": false
+    }
+  ]
+}
