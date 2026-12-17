@@ -35,10 +35,11 @@ The directories data/2020-2024/ and data/2025/ retain historical working files. 
 
 ## RQ2 and RQ4 evidence mapping
 
-The supplementary mapping uses the recorded rationales for all 119 publications and targeted full-text extraction for S028, S037, S090, S092 and S100. The other 114 publications were not newly extracted in full for these indicators. The counts describe explicit evidence in the available records.
+The supplementary mapping uses the recorded rationales for all 119 publications and targeted full-text extraction for S028, S037, S090, S092 and S100. Five further records received limited abstract or published-passage checks. The remaining 109 rely on recorded rationales. Four of the five full-text copies match the archive hashes; S092 matches by title and DOI but has a different hash. Counts describe explicit evidence in the records checked.
 
 | File | Contents |
 |---|---|
+| data/registro_revision_RQ2_RQ4.csv | 952 indicator decisions with evidence scope, basis and source links |
 | data/matriz_RQ2_RQ4.csv | Publication-level practice and outcome indicators, scope and existing validation codes |
 | data/evidencia_RQ2_RQ4.csv | Evidence basis and source link for each positive indicator |
 | data/metricas_RQ2_RQ4.json | Counts, study IDs and sensitivity results excluding S037 |
@@ -47,7 +48,7 @@ The supplementary mapping uses the recorded rationales for all 119 publications 
 
 A zero indicates no explicit support in the evidence checked, not absence in the publication. S037 shares two authors with this review. Its exclusion from the sensitivity check leaves 118 records without a documented modular-architecture example in this mapping. The original eligible corpus remains 119.
 
-The new indicator assignments were prepared with AI assistance and await author verification. Previous confirmations in ratificacion_autores.json do not cover these new assignments.
+The documentary reassessment used AI assistance. The decision register records the evidence supporting each assignment. Independent human ratings for this reassessment are not available. Previous confirmations in ratificacion_autores.json do not cover these new assignments. P1 includes 15 records, P2 one, P3 three and P4 two. O1 includes one record and O2 two. O3 and O4 are illustrative checks.
 
 ## Search strategies and manual update
 
@@ -80,4 +81,4 @@ The underlying studies cited in reviews were not deduplicated or pooled. Archive
 
 ## Scope of engineering and industrial evidence
 
-The five-dimensional map describes reported approaches, evaluation and contributions. It does not estimate proximity to production readiness, scalability, maintainability or industry-wide adoption. The practice indicators are based on recorded rationales and five targeted full-text cases, with the remaining 114 not re-extracted in full. See [the evidence scope note](data/alcance_madurez_industrial.md) for counts, sensitivity and limitations.
+The five-dimensional map describes reported approaches, evaluation and contributions. It does not estimate proximity to production readiness, scalability, maintainability or industry-wide adoption. The practice indicators are based on recorded rationales, five targeted full-text cases and five additional limited source checks. The other 109 records rely on recorded rationales alone. See [the evidence scope note](data/alcance_madurez_industrial.md) for counts, sensitivity and limitations.
