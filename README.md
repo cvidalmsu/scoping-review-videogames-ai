@@ -32,3 +32,19 @@ The source PDFs are not redistributed. Checksums identify the assessed archive c
 ## Historical files
 
 The directories data/2020-2024/ and data/2025/ retain historical working files. They are not the final analytical corpus. Use the files directly under data/ for the current analysis.
+
+## RQ2 and RQ4 evidence mapping
+
+The supplementary mapping uses the recorded rationales for all 119 publications and targeted full-text extraction for S028, S037, S090, S092 and S100. The other 114 publications were not newly extracted in full for these indicators. The counts describe explicit evidence in the available records.
+
+| File | Contents |
+|---|---|
+| data/matriz_RQ2_RQ4.csv | Publication-level practice and outcome indicators, scope and existing validation codes |
+| data/evidencia_RQ2_RQ4.csv | Evidence basis and source link for each positive indicator |
+| data/metricas_RQ2_RQ4.json | Counts, study IDs and sensitivity results excluding S037 |
+| data/generar_matriz_RQ2_RQ4.py | Reproduces the mapping outputs from corpus.csv and the recorded assignments |
+| data/README_RQ2_RQ4.md | Indicator definitions, provenance and limitations |
+
+A zero indicates no explicit support in the evidence checked, not absence in the publication. S037 shares two authors with this review. Its exclusion from the sensitivity check leaves 118 records without a documented modular-architecture example in this mapping. The original eligible corpus remains 119.
+
+The new indicator assignments were prepared with AI assistance and await author verification. Previous confirmations in ratificacion_autores.json do not cover these new assignments.
