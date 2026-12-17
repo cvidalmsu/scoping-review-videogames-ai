@@ -1,18 +1,28 @@
 {
   "n": 119,
-  "targeted_full_text": 5,
-  "rationale_only": 114,
+  "evidence_scope": {
+    "author thesis abstract + recorded conference rationale": 1,
+    "published original-language text excerpt + recorded rationale": 1,
+    "published text excerpt + recorded rationale": 1,
+    "publisher text excerpt + recorded rationale": 1,
+    "recorded rationale only": 109,
+    "source abstract + recorded rationale": 1,
+    "targeted full text, alternate copy": 1,
+    "targeted full text, archive hash matched": 4
+  },
   "codes": {
     "P1_engine": {
-      "count": 13,
+      "count": 15,
       "ids": [
         "S008",
         "S009",
         "S023",
         "S037",
         "S041",
+        "S042",
         "S049",
         "S064",
+        "S065",
         "S072",
         "S076",
         "S093",
@@ -49,9 +59,8 @@
       ]
     },
     "O2_compute_time_resource": {
-      "count": 3,
+      "count": 2,
       "ids": [
-        "S042",
         "S090",
         "S096"
       ]
@@ -76,12 +85,12 @@
     "V4": 45
   },
   "excluding_S037": {
-    "P1_engine": 12,
+    "P1_engine": 14,
     "P2_modular": 0,
     "P3_test_automation": 3,
     "P4_industry_input": 1,
     "O1_human_task_time": 0,
-    "O2_compute_time_resource": 3,
+    "O2_compute_time_resource": 2,
     "O3_perceived_time_saving": 0,
     "O4_proposed_scripting_saving": 1
   }
