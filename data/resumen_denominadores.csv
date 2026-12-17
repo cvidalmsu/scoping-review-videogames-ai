@@ -1,0 +1,7 @@
+group,n,V1,V2,V3,V4,C4,Q3_applicable,Q3_NA
+all,119,41,74,11,45,13,107,12
+excluding_pure_secondary,108,41,74,11,45,2,107,1
+primary_or_conceptual,105,41,73,11,44,0,105,0
+pure_secondary,11,0,0,0,0,11,0,11
+mixed,2,0,1,0,1,2,2,0
+contextual_agenda,1,0,0,0,0,0,0,1
