@@ -1,0 +1,88 @@
+{
+  "n": 119,
+  "targeted_full_text": 5,
+  "rationale_only": 114,
+  "codes": {
+    "P1_engine": {
+      "count": 13,
+      "ids": [
+        "S008",
+        "S009",
+        "S023",
+        "S037",
+        "S041",
+        "S049",
+        "S064",
+        "S072",
+        "S076",
+        "S093",
+        "S096",
+        "S100",
+        "S108"
+      ]
+    },
+    "P2_modular": {
+      "count": 1,
+      "ids": [
+        "S037"
+      ]
+    },
+    "P3_test_automation": {
+      "count": 3,
+      "ids": [
+        "S047",
+        "S081",
+        "S100"
+      ]
+    },
+    "P4_industry_input": {
+      "count": 2,
+      "ids": [
+        "S037",
+        "S092"
+      ]
+    },
+    "O1_human_task_time": {
+      "count": 1,
+      "ids": [
+        "S037"
+      ]
+    },
+    "O2_compute_time_resource": {
+      "count": 3,
+      "ids": [
+        "S042",
+        "S090",
+        "S096"
+      ]
+    },
+    "O3_perceived_time_saving": {
+      "count": 1,
+      "ids": [
+        "S037"
+      ]
+    },
+    "O4_proposed_scripting_saving": {
+      "count": 1,
+      "ids": [
+        "S100"
+      ]
+    }
+  },
+  "validation": {
+    "V1": 41,
+    "V2": 74,
+    "V3": 11,
+    "V4": 45
+  },
+  "excluding_S037": {
+    "P1_engine": 12,
+    "P2_modular": 0,
+    "P3_test_automation": 3,
+    "P4_industry_input": 1,
+    "O1_human_task_time": 0,
+    "O2_compute_time_resource": 3,
+    "O3_perceived_time_saving": 0,
+    "O4_proposed_scripting_saving": 1
+  }
+}
