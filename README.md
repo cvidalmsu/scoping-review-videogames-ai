@@ -56,8 +56,11 @@ The initial search targeted 2020–2024. The authors confirm April 2026 as the c
 | File | Contents |
 |---|---|
 | data/busquedas_estrategias_reportadas.json | Transcription of the reported forms and their provenance and limits |
-| data/inventario_hojas_2025.csv | Available workbook sheets, recorded decisions, hashes and file properties |
+| data/inventario_hojas_2025.csv | Five workbooks and eight sheets, decisions, blank rows, hashes and stored file properties |
+| data/verificar_inventario.py | Checks row reconciliation and optionally compares the inventory with local XLSX files |
 | data/README_busquedas.md | Scope of the search documentation and manual update |
+
+The inventory is published as a derived CSV. Four sheets in All Articles.xlsx overlap the database-labelled workbooks. Blank rows are not exclusions. The raw workbooks are not distributed. See [search documentation](data/README_busquedas.md) for counting rules and verification instructions.
 
 The Scopus form includes 2025 in its year limits. The other forms do not show year filters. Original exports and complete execution logs by database are unavailable. The workbooks do not establish that each form was rerun unchanged in the manual update. The aggregate workbook overlaps the database-labelled workbooks. Workbook rows are not query hit counts, and file properties do not establish execution dates. The historical PRISMA counts and the 119-publication corpus are unchanged.
 
