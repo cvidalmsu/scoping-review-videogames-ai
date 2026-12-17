@@ -1,123 +1,120 @@
-﻿study_id,title,url,link_type,verification
-S001,A Critical Evaluation of Procedural Content Generation Approaches for Digital Twins,https://doi.org/10.1155/2022/5629645,publisher_doi,Crossref title match
-S002,AI-Powered Game Design: Experts Employing ChatGPT in the Game Design Process,https://doi.org/10.55549/epstem.1406194,publisher_doi,Crossref title match
-S003,A Multifaceted Surrogate Model for Search-Based Procedural Content Generation,https://doi.org/10.1109/tg.2019.2931044,publisher_doi,Crossref title match
-S004,A Synset-Based Recommender Method for Mixed-Initiative Narrative World Creation,https://doi.org/10.1007/978-3-030-92300-6_2,publisher_doi,Crossref title match
-S005,A User-centered Framework for Human-AI Co-creativity,https://doi.org/10.1145/3613905.3650929,publisher_doi,Crossref title match
-S006,Automatic Generation of Affective 3D Virtual Environments from 2D Images,https://doi.org/10.5220/0008951301130124,publisher_doi,Crossref title match
-S007,Baba is Y'all 2.0: Design and Investigation of a Collaborative Mixed-Initiative System,https://doi.org/10.1109/tg.2022.3223527,publisher_doi,Crossref title match
-S008,Balancing Multiplayer Games across Player Skill Levels using Deep Reinforcement Learning,https://doi.org/10.5220/0010914200003116,publisher_doi,Crossref title match
-S009,Biome Generation Tool: A Mixed-Initiative Software for the Procedural Generation of Biomes,https://doi.org/10.3390/app13148070,publisher_doi,Crossref title match
-S010,Casual Creation of Tile Maps via Authorable Constraint-Based Generators,https://ceur-ws.org/Vol-3217/#paper18,publisher_source,Publisher-hosted paper; no DOI found in Crossref/DataCite title searches
-S011,Conceptual Game Expansion,https://doi.org/10.1109/tg.2021.3060005,publisher_doi,Crossref title match
-S012,Curve-Based Level Generation for a Full-Body VR Rhythm Game,https://doi.org/10.1609/aiide.v17i1.18918,publisher_doi,Crossref title match
-S013,Debugging Procedural Level Designs with Mental Maps,https://doi.org/10.1145/3555858.3564252,publisher_doi,Crossref title match
-S014,Designing Fictional Worlds for Play Through Large Language Models,https://doi.org/10.1115/detc2024-143923,publisher_doi,Crossref title match
-S015,Developing an AI-Assisted Low-Resource Spoken Language Learning App for Children,https://doi.org/10.1109/access.2023.3304274,publisher_doi,Crossref title match
-S016,Digital Technologies for Innovative Mental Health Rehabilitation,https://doi.org/10.3390/electronics10182260,publisher_doi,Crossref title match
-S017,Evaluating Mixed-Initiative Procedural Level Design Tools using a Triple-Blind Mixed-Method User Study,https://doi.org/10.1109/tg.2021.3086215,publisher_doi,Crossref title match
-S018,Evaluating the Usage of Text to 3D Scene Generation Methods in Game-Based Learning,https://doi.org/10.1109/cscs59211.2023.00105,publisher_doi,Crossref title match
-S019,Evaluation of a Multi-Agent Human-in-the-Loop Game Design System,https://doi.org/10.1145/3531009,publisher_doi,Crossref title match
-S020,Exploring Minecraft Settlement Generators with Generative Shift Analysis,https://doi.org/10.48550/arXiv.2309.05371,preprint_doi,DataCite title match; arXiv preprint
-S021,Generating Lode Runner Levels by Learning Player Paths with LSTMs,https://doi.org/10.1145/3472538.3472602,publisher_doi,Crossref title match
-S022,Generating Object Placements for Optimum Exploration and Unpredictability in Medium-Coupling Educational Games,https://doi.org/10.1109/3ict51146.2020.9311976,publisher_doi,Crossref title match
-S023,Generating Procedural Dungeons using Machine Learning Methods,https://doi.org/10.1109/sbgames51465.2020.00022,publisher_doi,Crossref title match
-S024,Generating Race Tracks with Repulsive Curves,https://doi.org/10.1109/cog60054.2024.10645670,publisher_doi,Crossref title match
-S025,Germinate: A Mixed-Initiative Casual Creator for Rhetorical Games,https://doi.org/10.1609/aiide.v16i1.7417,publisher_doi,Crossref title match
-S026,Gram-Elites: N-Gram Based Quality-Diversity Search,https://doi.org/10.1145/3472538.3472599,publisher_doi,Crossref title match
-S027,Harmony in Hierarchy: Mixed-Initiative Music Composition Inspired by WFC,https://doi.org/10.1007/978-3-031-74353-5_20,publisher_doi,Crossref title match
-S028,HarmonyMapper: Generating Emotionally Diverse Chord Progressions for Games,https://ceur-ws.org/Vol-3626/#paper2,publisher_source,Publisher-hosted paper; no DOI found in Crossref/DataCite title searches
-S029,"Honey, I'm Home: An Adventure Game with Procedurally Generated Narrative Puzzles",https://doi.org/10.1007/978-3-030-62516-0_30,publisher_doi,Crossref title match
-S030,Impressions of the GDMC AI Settlement Generation Challenge in Minecraft,https://doi.org/10.1145/3555858.3555940,publisher_doi,Crossref title match
-S031,Interactive Constrained MAP-Elites: Analysis and Evaluation of the Expressiveness of the Feature Dimensions,https://doi.org/10.1109/tg.2020.3046133,publisher_doi,Crossref title match
-S032,Interactive Evolution and Exploration Within Latent Level-Design Space of Generative Adversarial Networks,https://doi.org/10.1145/3377930.3389821,publisher_doi,Crossref title match
-S033,Interactive Latent Variable Evolution for the Generation of Minecraft Structures,https://doi.org/10.1145/3582437.3587208,publisher_doi,Crossref title match
-S034,Tessera: A Practical System for Extended WaveFunctionCollapse,https://doi.org/10.1145/3472538.3472605,publisher_doi,Crossref title match
-S035,Learning Controllable 3D Level Generators,https://doi.org/10.1145/3555858.3563273,publisher_doi,Crossref title match
-S036,Learning to Evolve Procedural Content in Games Using Cultural Algorithms,https://doi.org/10.1109/transai54797.2022.00026,publisher_doi,Crossref title match
-S037,Level Building Sidekick: An AI-Assisted Level Editor Package for Unity,https://doi.org/10.1609/aiide.v19i1.27535,publisher_doi,Crossref title match
-S038,Level Generation Through Large Language Models,https://doi.org/10.1145/3582437.3587211,publisher_doi,Crossref title match
-S039,Lode Enhancer: Level Co-creation Through Scaling,https://doi.org/10.1145/3582437.3587206,publisher_doi,Crossref title match
-S040,miWFC: Designer Empowerment through Mixed-Initiative Wave Function Collapse,https://doi.org/10.1145/3555858.3563266,publisher_doi,Crossref title match
-S041,MyRoom: A Unity Plugin for Procedural and Interactive Indoor Scene Synthesis,https://doi.org/10.1109/cog57401.2023.10333189,publisher_doi,Crossref title match
-S042,Phylogenix: Bringing Phylogenetics to Unity,https://doi.org/10.1145/3646548.3676604,publisher_doi,Crossref title match
-S043,Pixel Art Character Generation as an Image-to-Image Translation Problem using GANs,https://doi.org/10.1016/j.gmod.2024.101213,publisher_doi,Crossref title match
-S044,Practical PCG Through Large Language Models,https://doi.org/10.1109/cog57401.2023.10333197,publisher_doi,Crossref title match
-S045,Procedural Video Game Scene Generation by Genetic and Neutrosophic WASPAS Algorithms,https://doi.org/10.3390/app12020772,publisher_doi,Crossref title match
-S046,Questgram [Qg]: Toward a Mixed-Initiative Quest Generation Tool,https://doi.org/10.1145/3472538.3472544,publisher_doi,Crossref title match
-S047,Search-Based Automated Play Testing of Computer Games: A Model-Based Approach,https://doi.org/10.1007/978-3-030-88106-1_5,publisher_doi,Crossref title match
-S048,Semi-Automatic Construction of Video Game Design Prototypes with MaruGen,https://doi.org/10.17533/udea.redin.20200369,publisher_doi,Crossref title match
-S049,Squeezer: A Mixed-Initiative Tool for Designing Juice Effects,https://doi.org/10.1145/3472538.3472575,publisher_doi,Crossref title match
-S050,Start Small: Training Controllable Game Level Generators without Training Data by Learning at Multiple Sizes,https://doi.org/10.1016/j.aej.2023.04.019,publisher_doi,Crossref title match
-S051,Story Designer: Towards a Mixed-Initiative Tool to Create Narrative Structures,https://doi.org/10.1145/3555858.3555929,publisher_doi,Crossref title match
-S052,SuSketch: Surrogate Models of Gameplay as a Design Assistant,https://doi.org/10.1109/tg.2021.3068360,publisher_doi,Crossref title match
-S053,Systematic Review of GAN for Enhancing Efficiency in AI in Gaming,https://doi.org/10.1109/acroset62108.2024.10743943,publisher_doi,Crossref title match
-S054,Temporally Coherent Video Cartoonization for Animation Scenery Generation,https://doi.org/10.3390/electronics13173462,publisher_doi,Crossref title match
-S055,The Impact of Visualizing Design Gradients for Human Designers,https://doi.org/10.1609/aiide.v17i1.18886,publisher_doi,Crossref title match
-S056,TileTerror: A System for Procedurally Generating 2D Horror Maps,https://ceur-ws.org/Vol-3217/#paper13,publisher_source,Publisher-hosted paper; no DOI found in Crossref/DataCite title searches
-S057,TOAD-GAN: Coherent Style Level Generation from a Single Example,https://doi.org/10.1609/aiide.v16i1.7401,publisher_doi,Crossref title match
-S058,To Make Sense of Procedurally Generated Dungeons,https://doi.org/10.1145/3383668.3419890,publisher_doi,Crossref title match
-S059,Designer Modeling through Design Style Clustering,https://doi.org/10.1109/tg.2022.3143800,publisher_doi,Crossref title match
-S060,Towards Authoring Open-Ended Behaviors for Narrative Puzzle Games with Large Language Model Support,https://doi.org/10.1145/3649921.3656975,publisher_doi,Crossref title match
-S061,Towards Friendly Mixed Initiative Procedural Content Generation: Three Pillars of Industry,https://doi.org/10.1145/3402942.3402946,publisher_doi,Crossref title match
-S062,Towards Procedural Generation of Narrative Puzzles for Open World Games,https://doi.org/10.1007/978-3-031-47658-7_13,publisher_doi,Crossref title match
-S063,Using Unconditional Diffusion Models in Level Generation for Super Mario Bros.,https://doi.org/10.23919/mva57639.2023.10215856,publisher_doi,Crossref title match
-S064,V4Design: Intelligent Analysis and Integration of Multimedia Content for Creative Industries,https://doi.org/10.1109/jsyst.2022.3217655,publisher_doi,Crossref title match
-S065,3D Facial Thai Speech Animation Generation for Game Development,https://doi.org/10.1109/ccet66260.2025.11199531,publisher_doi,Crossref title match
-S066,A Hybrid Co-Finetuning Approach for Visual Bug Detection in Video Games,https://doi.org/10.1609/aiide.v21i1.36820,publisher_doi,Crossref title match
-S067,Designer Difficulties: Visualizing the Possibility Spaces of Dynamic Difficulty Adjustment Systems,https://doi.org/10.1609/aiide.v21i1.36835,publisher_doi,Crossref title match
-S068,From Explainability to Interpretability: A Case Study on Game AI Using Program Synthesis,https://doi.org/10.1609/aiide.v21i1.36849,publisher_doi,Crossref title match
-S069,Enhancing Game AI Behaviors with Large Language Models and Agentic AI,https://doi.org/10.1145/3696630.3728553,publisher_doi,Crossref title match
-S070,Enhancing User Experience Evaluation of Graphic Art Style Games through Collaboration with Generative AI,https://doi.org/10.1145/3708036.3708042,publisher_doi,Crossref title match
-S071,GNNetic: Unpacking Player Decisions in Multiplayer Card Games to Drive Interface Design Improvements and Personalized Skill Enhancement: An Online Rummy Case Study,https://doi.org/10.1145/3748625,publisher_doi,Crossref title match
-S072,AI-Driven NPC Dialogues for Immersive Gameplay: Integrating OpenAI's NLP Technology in Unity-Based Games,https://doi.org/10.1109/icvars66454.2025.11198669,publisher_doi,Crossref title match
-S073,Controllable Procedural Generation of Race Track Surroundings for Iterative Level Design,https://doi.org/10.1109/cog64752.2025.11114175,publisher_doi,Crossref title match
-S074,Diversity-Oriented Testing for Competitive Game Agent via Constraint-Guided Adversarial Agent Training,https://doi.org/10.1109/tse.2024.3491193,publisher_doi,Crossref title match
-S075,Goal-Oriented Interactions in Games Using LLMs,https://doi.org/10.1109/tg.2024.3515807,publisher_doi,Crossref title match
-S076,NPC Behavior in Games Using Unity ML-Agents: A Reinforcement Learning Approach,https://doi.org/10.1109/autocom64127.2025.10956320,publisher_doi,Crossref title match
-S077,Procedural Game Content Generation using Machine Learning,https://doi.org/10.1109/ginotech63460.2025.11076961,publisher_doi,Crossref title match
-S078,Radial-Layered Procedural Dungeon Generation,https://doi.org/10.1109/iccmc65190.2025.11140898,publisher_doi,Crossref title match
-S079,"Procedural Game Level Generation with GANs: Potential, Weaknesses, and Unresolved Challenges in the Literature",https://doi.org/10.1007/s11042-025-20612-9,publisher_doi,Crossref title match
-S081,ScriptDoctor: Automatic Generation of PuzzleScript Games via Large Language Models and Tree Search,https://doi.org/10.1109/cog64752.2025.11114269,publisher_doi,Crossref title match
-S083,A Survey on the Development of Human-Centered Artificial Agents for Fighting Games,https://doi.org/10.1109/tg.2025.3577552,publisher_doi,Crossref title match
-S084,Analyzing Enemy Behavior Difficulty: An Automated Framework Exploiting Behavior Trees,https://doi.org/10.1109/gem66882.2025.11155666,publisher_doi,Crossref title match
-S085,AntiCheatPT: A Transformer-Based Approach to Cheat Detection in Competitive Computer Games,https://doi.org/10.1109/cog64752.2025.11114092,publisher_doi,Crossref title match
-S086,Generative AI in Procedural Content Generation for Computer Games: Key Contributions and Trends,https://doi.org/10.1109/tensymp63728.2025.11144949,publisher_doi,Crossref title match
-S087,Human-Like Bots for Tactical Shooters Using Compute-Efficient Sensors,https://doi.org/10.1109/tg.2025.3593919,publisher_doi,Crossref title match
-S088,Image-Based Video Game Asset Generation and Evaluation Using Deep Learning: A Systematic Review of Methods and Applications,https://doi.org/10.1109/tg.2024.3487054,publisher_doi,Crossref title match
-S090,Puzzle-Level Generation with Simple-Tiled and Graph-Based Wave Function Collapse Algorithms,https://doi.org/10.1109/tg.2024.3368017,publisher_doi,Crossref title match
-S091,Seamless Tutorial: Contextual State Transition Generation Based on Player Internal Knowledge,https://doi.org/10.1109/tg.2025.3596055,publisher_doi,Crossref title match
-S092,Emergence of Player Tactics by Expert-Guided Machine Learning: An Industry Tower Defence Case Study,https://doi.org/10.1016/j.entcom.2025.100963,publisher_doi,Crossref title match
-S093,Leveraging Deep Reinforcement Learning for Dynamic NPC Behavior and Enhanced Player Experience in Unity3D,https://doi.org/10.1016/j.entcom.2025.101007,publisher_doi,Crossref title match
-S094,Verbal Harassment Detection in Online Games using Machine Learning Methods,https://doi.org/10.1016/j.entcom.2025.101009,publisher_doi,Crossref title match
-S095,Solutions for Dynamic Difficulty Adjustment in Digital Games: A Systematic Literature Review,https://doi.org/10.1016/j.entcom.2025.101041,publisher_doi,Crossref title match
-S096,Development of a Visual Perception System for Game Agents in Video Games,https://doi.org/10.3103/s0005105525700931,publisher_doi,Crossref title match
-S097,Asking AI to Eat Its Own Cooking: Artificial Experience vs. Hypothetical Experience in Playtesting,https://doi.org/10.1080/10447318.2025.2587239,publisher_doi,Crossref title match
-S098,Real-Time Player Engagement Measurement using Nonintrusive Game Telemetry,https://doi.org/10.1109/ojim.2025.3555326,publisher_doi,Crossref title match
-S099,A Generative AI Game Jam Case Study from October 2024,https://doi.org/10.1109/cvprw67362.2025.00066,publisher_doi,Crossref title match
-S100,Using Planning for Automated Testing of Video Games,https://doi.org/10.24963/ijcai.2025/1250,publisher_doi,Crossref title match
-S101,Across-Game Engagement Modelling via Few-Shot Learning,https://doi.org/10.1007/978-3-031-92387-6_27,publisher_doi,Crossref title match
-S102,Emotionalyzer: Player's Facial Emotion Recognition ML Model for Video Game Testing Automation,https://doi.org/10.5220/0013439400003929,publisher_doi,Crossref title match
-S103,Group Behavior Simulation in Multi-Character Interactions: Game Narrative Generation Algorithms Based on Social Proof Theory,https://doi.org/10.59429/esp.v10i7.3866,publisher_doi,Crossref title match
-S104,Automatic Identification of Game Stuttering via Gameplay Videos Analysis,https://doi.org/10.1145/3695992,publisher_doi,Crossref title match
-S105,A Comprehensive Model of Automated Evaluation of Difficulty in Platformer Games,https://doi.org/10.1145/3705013,publisher_doi,Crossref title match
-S106,"Progression Balancing $\times$ Baldur's Gate 3: Insights, Terms and Tools for Multi-Dimensional Video Game Balance",https://doi.org/10.1145/3706598.3713162,publisher_doi,Crossref title match
-S107,Support Autonomy: Exploring Player Perspectives on AI-Supported Onboarding in Video Games,https://doi.org/10.1145/3706598.3713576,publisher_doi,Crossref title match
-S108,DreamGarden: A Designer Assistant for Growing Games from a Single Prompt,https://doi.org/10.1145/3706598.3714233,publisher_doi,Crossref title match
-S109,"Dreamcrafter: Immersive Editing of 3D Radiance Fields Through Flexible, Generative Inputs and Outputs",https://doi.org/10.1145/3706598.3714312,publisher_doi,Crossref title match
-S110,The Many Challenges of Human-Like Agents in Virtual Game Environments,https://doi.org/10.65109/mdlb1176,publisher_doi,Crossref title match
-S111,Malinowski in the Age of AI: Can Large Language Models Create a Text Game Based on an Anthropological Classic?,https://doi.org/10.1145/3719236.3719240,publisher_doi,Crossref title match
-S112,Towards a Celeste AI Framework: Agent-Free Automated 2D Level Generation for Multidirectional Platformers,https://doi.org/10.1145/3723498.3723796,publisher_doi,Crossref title match
-S113,Slice of Life: A Social Physics Game with Interactive Conversations using Symbolically Grounded LLM-Based Generative Dialogue,https://doi.org/10.1145/3723498.3723806,publisher_doi,Crossref title match
-S114,Constraint Is All You Need: Optimization-Based 3D Level Generation with LLMs,https://doi.org/10.1145/3723498.3723840,publisher_doi,Crossref title match
-S115,"Towards Adaptive Difficulty and Personalized Player Experience: A Data-Driven Approach Combining Game Analytics, Sensor Data, and Personality Traits",https://doi.org/10.1145/3743049.3743070,publisher_doi,Crossref title match
-S116,GRAB: Griefing Recognition via Anomaly Behavior Detection,https://doi.org/10.1145/3744736.3749354,publisher_doi,Crossref title match
-S117,"Democratizing Game Modding with GenAI: A Case Study of StarCharM, a Stardew Valley Character Maker",https://doi.org/10.1145/3748612,publisher_doi,Crossref title match
-S118,AI-Driven NPCs Enhancing Player Challenges and Skill Development in Games,https://doi.org/10.1145/3749012.3749054,publisher_doi,Crossref title match
-S119,Boosting Mixed-Initiative Co-Creativity in Game Design: A Tutorial,https://doi.org/10.1145/3759914,publisher_doi,Crossref title match
-S120,Generative AI for Emotional and Cultural Engagement in Interactive Games,https://doi.org/10.1145/3770445.3770463,publisher_doi,Crossref title match
-S121,Remaking Game Art Based on Deep Learning,https://doi.org/10.1145/3772726.3772850,publisher_doi,Crossref title match
-S122,The Use of Artificial Intelligence Technology in Game Development,https://doi.org/10.1145/3773365.3773548,publisher_doi,Crossref title match
-S123,Exploring Technological Pathways for Game Intelligence Paradigms of Dynamic Content Generation and Adaptive Interaction Based on an AI Fusion Framework,https://doi.org/10.1145/3777730.3777806,publisher_doi,Crossref title match
-S124,Generative AI in Game Development: A Bibliometric Study with an Auditable Computing Workflow,https://doi.org/10.1145/3777730.3777843,publisher_doi,Crossref title match
-S125,"A Systematic Review of Generative AI on Game Character Creation: Applications, Challenges, and Future Trends",https://doi.org/10.1109/tg.2025.3564869,publisher_doi,Crossref title match
+study_id,title,url,link_type
+S001,A Critical Evaluation of Procedural Content Generation Approaches for Digital Twins,https://doi.org/10.1155/2022/5629645,doi
+S002,AI-Powered Game Design: Experts Employing ChatGPT in the Game Design Process,https://doi.org/10.55549/epstem.1406194,doi
+S003,A Multifaceted Surrogate Model for Search-Based Procedural Content Generation,https://doi.org/10.1109/tg.2019.2931044,doi
+S004,A Synset-Based Recommender Method for Mixed-Initiative Narrative World Creation,https://doi.org/10.1007/978-3-030-92300-6_2,doi
+S005,A User-centered Framework for Human-AI Co-creativity,https://doi.org/10.1145/3613905.3650929,doi
+S007,Baba is Y'all 2.0: Design and Investigation of a Collaborative Mixed-Initiative System,https://doi.org/10.1109/tg.2022.3223527,doi
+S008,Balancing Multiplayer Games across Player Skill Levels using Deep Reinforcement Learning,https://doi.org/10.5220/0010914200003116,doi
+S009,Biome Generation Tool: A Mixed-Initiative Software for the Procedural Generation of Biomes,https://doi.org/10.3390/app13148070,doi
+S010,Casual Creation of Tile Maps via Authorable Constraint-Based Generators,https://ceur-ws.org/Vol-3217/#paper18,publisher_source
+S011,Conceptual Game Expansion,https://doi.org/10.1109/tg.2021.3060005,doi
+S012,Curve-Based Level Generation for a Full-Body VR Rhythm Game,https://doi.org/10.1609/aiide.v17i1.18918,doi
+S013,Debugging Procedural Level Designs with Mental Maps,https://doi.org/10.1145/3555858.3564252,doi
+S014,Designing Fictional Worlds for Play Through Large Language Models,https://doi.org/10.1115/detc2024-143923,doi
+S017,Evaluating Mixed-Initiative Procedural Level Design Tools using a Triple-Blind Mixed-Method User Study,https://doi.org/10.1109/tg.2021.3086215,doi
+S018,Evaluating the Usage of Text to 3D Scene Generation Methods in Game-Based Learning,https://doi.org/10.1109/cscs59211.2023.00105,doi
+S019,Evaluation of a Multi-Agent Human-in-the-Loop Game Design System,https://doi.org/10.1145/3531009,doi
+S020,Exploring Minecraft Settlement Generators with Generative Shift Analysis,https://doi.org/10.48550/arXiv.2309.05371,doi
+S021,Generating Lode Runner Levels by Learning Player Paths with LSTMs,https://doi.org/10.1145/3472538.3472602,doi
+S022,Generating Object Placements for Optimum Exploration and Unpredictability in Medium-Coupling Educational Games,https://doi.org/10.1109/3ict51146.2020.9311976,doi
+S023,Generating Procedural Dungeons using Machine Learning Methods,https://doi.org/10.1109/sbgames51465.2020.00022,doi
+S024,Generating Race Tracks with Repulsive Curves,https://doi.org/10.1109/cog60054.2024.10645670,doi
+S025,Germinate: A Mixed-Initiative Casual Creator for Rhetorical Games,https://doi.org/10.1609/aiide.v16i1.7417,doi
+S026,Gram-Elites: N-Gram Based Quality-Diversity Search,https://doi.org/10.1145/3472538.3472599,doi
+S027,Harmony in Hierarchy: Mixed-Initiative Music Composition Inspired by WFC,https://doi.org/10.1007/978-3-031-74353-5_20,doi
+S028,HarmonyMapper: Generating Emotionally Diverse Chord Progressions for Games,https://ceur-ws.org/Vol-3626/#paper2,publisher_source
+S029,"Honey, I'm Home: An Adventure Game with Procedurally Generated Narrative Puzzles",https://doi.org/10.1007/978-3-030-62516-0_30,doi
+S030,Impressions of the GDMC AI Settlement Generation Challenge in Minecraft,https://doi.org/10.1145/3555858.3555940,doi
+S031,Interactive Constrained MAP-Elites: Analysis and Evaluation of the Expressiveness of the Feature Dimensions,https://doi.org/10.1109/tg.2020.3046133,doi
+S032,Interactive Evolution and Exploration Within Latent Level-Design Space of Generative Adversarial Networks,https://doi.org/10.1145/3377930.3389821,doi
+S033,Interactive Latent Variable Evolution for the Generation of Minecraft Structures,https://doi.org/10.1145/3582437.3587208,doi
+S034,Tessera: A Practical System for Extended WaveFunctionCollapse,https://doi.org/10.1145/3472538.3472605,doi
+S035,Learning Controllable 3D Level Generators,https://doi.org/10.1145/3555858.3563273,doi
+S036,Learning to Evolve Procedural Content in Games Using Cultural Algorithms,https://doi.org/10.1109/transai54797.2022.00026,doi
+S037,Level Building Sidekick: An AI-Assisted Level Editor Package for Unity,https://doi.org/10.1609/aiide.v19i1.27535,doi
+S038,Level Generation Through Large Language Models,https://doi.org/10.1145/3582437.3587211,doi
+S039,Lode Enhancer: Level Co-creation Through Scaling,https://doi.org/10.1145/3582437.3587206,doi
+S040,miWFC: Designer Empowerment through Mixed-Initiative Wave Function Collapse,https://doi.org/10.1145/3555858.3563266,doi
+S041,MyRoom: A Unity Plugin for Procedural and Interactive Indoor Scene Synthesis,https://doi.org/10.1109/cog57401.2023.10333189,doi
+S042,Phylogenix: Bringing Phylogenetics to Unity,https://doi.org/10.1145/3646548.3676604,doi
+S043,Pixel Art Character Generation as an Image-to-Image Translation Problem using GANs,https://doi.org/10.1016/j.gmod.2024.101213,doi
+S044,Practical PCG Through Large Language Models,https://doi.org/10.1109/cog57401.2023.10333197,doi
+S045,Procedural Video Game Scene Generation by Genetic and Neutrosophic WASPAS Algorithms,https://doi.org/10.3390/app12020772,doi
+S046,Questgram [Qg]: Toward a Mixed-Initiative Quest Generation Tool,https://doi.org/10.1145/3472538.3472544,doi
+S047,Search-Based Automated Play Testing of Computer Games: A Model-Based Approach,https://doi.org/10.1007/978-3-030-88106-1_5,doi
+S048,Semi-Automatic Construction of Video Game Design Prototypes with MaruGen,https://doi.org/10.17533/udea.redin.20200369,doi
+S049,Squeezer: A Mixed-Initiative Tool for Designing Juice Effects,https://doi.org/10.1145/3472538.3472575,doi
+S050,Start Small: Training Controllable Game Level Generators without Training Data by Learning at Multiple Sizes,https://doi.org/10.1016/j.aej.2023.04.019,doi
+S051,Story Designer: Towards a Mixed-Initiative Tool to Create Narrative Structures,https://doi.org/10.1145/3555858.3555929,doi
+S052,SuSketch: Surrogate Models of Gameplay as a Design Assistant,https://doi.org/10.1109/tg.2021.3068360,doi
+S053,Systematic Review of GAN for Enhancing Efficiency in AI in Gaming,https://doi.org/10.1109/acroset62108.2024.10743943,doi
+S055,The Impact of Visualizing Design Gradients for Human Designers,https://doi.org/10.1609/aiide.v17i1.18886,doi
+S056,TileTerror: A System for Procedurally Generating 2D Horror Maps,https://ceur-ws.org/Vol-3217/#paper13,publisher_source
+S057,TOAD-GAN: Coherent Style Level Generation from a Single Example,https://doi.org/10.1609/aiide.v16i1.7401,doi
+S058,To Make Sense of Procedurally Generated Dungeons,https://doi.org/10.1145/3383668.3419890,doi
+S059,Designer Modeling through Design Style Clustering,https://doi.org/10.1109/tg.2022.3143800,doi
+S060,Towards Authoring Open-Ended Behaviors for Narrative Puzzle Games with Large Language Model Support,https://doi.org/10.1145/3649921.3656975,doi
+S061,Towards Friendly Mixed Initiative Procedural Content Generation: Three Pillars of Industry,https://doi.org/10.1145/3402942.3402946,doi
+S062,Towards Procedural Generation of Narrative Puzzles for Open World Games,https://doi.org/10.1007/978-3-031-47658-7_13,doi
+S063,Using Unconditional Diffusion Models in Level Generation for Super Mario Bros.,https://doi.org/10.23919/mva57639.2023.10215856,doi
+S064,V4Design: Intelligent Analysis and Integration of Multimedia Content for Creative Industries,https://doi.org/10.1109/jsyst.2022.3217655,doi
+S065,3D Facial Thai Speech Animation Generation for Game Development,https://doi.org/10.1109/ccet66260.2025.11199531,doi
+S066,A Hybrid Co-Finetuning Approach for Visual Bug Detection in Video Games,https://doi.org/10.1609/aiide.v21i1.36820,doi
+S067,Designer Difficulties: Visualizing the Possibility Spaces of Dynamic Difficulty Adjustment Systems,https://doi.org/10.1609/aiide.v21i1.36835,doi
+S068,From Explainability to Interpretability: A Case Study on Game AI Using Program Synthesis,https://doi.org/10.1609/aiide.v21i1.36849,doi
+S069,Enhancing Game AI Behaviors with Large Language Models and Agentic AI,https://doi.org/10.1145/3696630.3728553,doi
+S070,Enhancing User Experience Evaluation of Graphic Art Style Games through Collaboration with Generative AI,https://doi.org/10.1145/3708036.3708042,doi
+S071,GNNetic: Unpacking Player Decisions in Multiplayer Card Games to Drive Interface Design Improvements and Personalized Skill Enhancement: An Online Rummy Case Study,https://doi.org/10.1145/3748625,doi
+S072,AI-Driven NPC Dialogues for Immersive Gameplay: Integrating OpenAI's NLP Technology in Unity-Based Games,https://doi.org/10.1109/icvars66454.2025.11198669,doi
+S073,Controllable Procedural Generation of Race Track Surroundings for Iterative Level Design,https://doi.org/10.1109/cog64752.2025.11114175,doi
+S074,Diversity-Oriented Testing for Competitive Game Agent via Constraint-Guided Adversarial Agent Training,https://doi.org/10.1109/tse.2024.3491193,doi
+S075,Goal-Oriented Interactions in Games Using LLMs,https://doi.org/10.1109/tg.2024.3515807,doi
+S076,NPC Behavior in Games Using Unity ML-Agents: A Reinforcement Learning Approach,https://doi.org/10.1109/autocom64127.2025.10956320,doi
+S077,Procedural Game Content Generation using Machine Learning,https://doi.org/10.1109/ginotech63460.2025.11076961,doi
+S078,Radial-Layered Procedural Dungeon Generation,https://doi.org/10.1109/iccmc65190.2025.11140898,doi
+S079,"Procedural Game Level Generation with GANs: Potential, Weaknesses, and Unresolved Challenges in the Literature",https://doi.org/10.1007/s11042-025-20612-9,doi
+S081,ScriptDoctor: Automatic Generation of PuzzleScript Games via Large Language Models and Tree Search,https://doi.org/10.1109/cog64752.2025.11114269,doi
+S083,A Survey on the Development of Human-Centered Artificial Agents for Fighting Games,https://doi.org/10.1109/tg.2025.3577552,doi
+S084,Analyzing Enemy Behavior Difficulty: An Automated Framework Exploiting Behavior Trees,https://doi.org/10.1109/gem66882.2025.11155666,doi
+S085,AntiCheatPT: A Transformer-Based Approach to Cheat Detection in Competitive Computer Games,https://doi.org/10.1109/cog64752.2025.11114092,doi
+S086,Generative AI in Procedural Content Generation for Computer Games: Key Contributions and Trends,https://doi.org/10.1109/tensymp63728.2025.11144949,doi
+S087,Human-Like Bots for Tactical Shooters Using Compute-Efficient Sensors,https://doi.org/10.1109/tg.2025.3593919,doi
+S088,Image-Based Video Game Asset Generation and Evaluation Using Deep Learning: A Systematic Review of Methods and Applications,https://doi.org/10.1109/tg.2024.3487054,doi
+S090,Puzzle-Level Generation with Simple-Tiled and Graph-Based Wave Function Collapse Algorithms,https://doi.org/10.1109/tg.2024.3368017,doi
+S091,Seamless Tutorial: Contextual State Transition Generation Based on Player Internal Knowledge,https://doi.org/10.1109/tg.2025.3596055,doi
+S092,Emergence of Player Tactics by Expert-Guided Machine Learning: An Industry Tower Defence Case Study,https://doi.org/10.1016/j.entcom.2025.100963,doi
+S093,Leveraging Deep Reinforcement Learning for Dynamic NPC Behavior and Enhanced Player Experience in Unity3D,https://doi.org/10.1016/j.entcom.2025.101007,doi
+S094,Verbal Harassment Detection in Online Games using Machine Learning Methods,https://doi.org/10.1016/j.entcom.2025.101009,doi
+S095,Solutions for Dynamic Difficulty Adjustment in Digital Games: A Systematic Literature Review,https://doi.org/10.1016/j.entcom.2025.101041,doi
+S096,Development of a Visual Perception System for Game Agents in Video Games,https://doi.org/10.3103/s0005105525700931,doi
+S097,Asking AI to Eat Its Own Cooking: Artificial Experience vs. Hypothetical Experience in Playtesting,https://doi.org/10.1080/10447318.2025.2587239,doi
+S098,Real-Time Player Engagement Measurement using Nonintrusive Game Telemetry,https://doi.org/10.1109/ojim.2025.3555326,doi
+S099,A Generative AI Game Jam Case Study from October 2024,https://doi.org/10.1109/cvprw67362.2025.00066,doi
+S100,Using Planning for Automated Testing of Video Games,https://doi.org/10.24963/ijcai.2025/1250,doi
+S101,Across-Game Engagement Modelling via Few-Shot Learning,https://doi.org/10.1007/978-3-031-92387-6_27,doi
+S102,Emotionalyzer: Player's Facial Emotion Recognition ML Model for Video Game Testing Automation,https://doi.org/10.5220/0013439400003929,doi
+S103,Group Behavior Simulation in Multi-Character Interactions: Game Narrative Generation Algorithms Based on Social Proof Theory,https://doi.org/10.59429/esp.v10i7.3866,doi
+S104,Automatic Identification of Game Stuttering via Gameplay Videos Analysis,https://doi.org/10.1145/3695992,doi
+S105,A Comprehensive Model of Automated Evaluation of Difficulty in Platformer Games,https://doi.org/10.1145/3705013,doi
+S106,"Progression Balancing × Baldur's Gate 3: Insights, Terms and Tools for Multi-Dimensional Video Game Balance",https://doi.org/10.1145/3706598.3713162,doi
+S107,Support Autonomy: Exploring Player Perspectives on AI-Supported Onboarding in Video Games,https://doi.org/10.1145/3706598.3713576,doi
+S108,DreamGarden: A Designer Assistant for Growing Games from a Single Prompt,https://doi.org/10.1145/3706598.3714233,doi
+S109,"Dreamcrafter: Immersive Editing of 3D Radiance Fields Through Flexible, Generative Inputs and Outputs",https://doi.org/10.1145/3706598.3714312,doi
+S110,The Many Challenges of Human-Like Agents in Virtual Game Environments,https://doi.org/10.65109/mdlb1176,doi
+S111,Malinowski in the Age of AI: Can Large Language Models Create a Text Game Based on an Anthropological Classic?,https://doi.org/10.1145/3719236.3719240,doi
+S112,Towards a Celeste AI Framework: Agent-Free Automated 2D Level Generation for Multidirectional Platformers,https://doi.org/10.1145/3723498.3723796,doi
+S113,Slice of Life: A Social Physics Game with Interactive Conversations using Symbolically Grounded LLM-Based Generative Dialogue,https://doi.org/10.1145/3723498.3723806,doi
+S114,Constraint Is All You Need: Optimization-Based 3D Level Generation with LLMs,https://doi.org/10.1145/3723498.3723840,doi
+S115,"Towards Adaptive Difficulty and Personalized Player Experience: A Data-Driven Approach Combining Game Analytics, Sensor Data, and Personality Traits",https://doi.org/10.1145/3743049.3743070,doi
+S116,GRAB: Griefing Recognition via Anomaly Behavior Detection,https://doi.org/10.1145/3744736.3749354,doi
+S117,"Democratizing Game Modding with GenAI: A Case Study of StarCharM, a Stardew Valley Character Maker",https://doi.org/10.1145/3748612,doi
+S118,AI-Driven NPCs Enhancing Player Challenges and Skill Development in Games,https://doi.org/10.1145/3749012.3749054,doi
+S119,Boosting Mixed-Initiative Co-Creativity in Game Design: A Tutorial,https://doi.org/10.1145/3759914,doi
+S120,Generative AI for Emotional and Cultural Engagement in Interactive Games,https://doi.org/10.1145/3770445.3770463,doi
+S121,Remaking Game Art Based on Deep Learning,https://doi.org/10.1145/3772726.3772850,doi
+S122,The Use of Artificial Intelligence Technology in Game Development,https://doi.org/10.1145/3773365.3773548,doi
+S123,Exploring Technological Pathways for Game Intelligence Paradigms of Dynamic Content Generation and Adaptive Interaction Based on an AI Fusion Framework,https://doi.org/10.1145/3777730.3777806,doi
+S124,Generative AI in Game Development: A Bibliometric Study with an Auditable Computing Workflow,https://doi.org/10.1145/3777730.3777843,doi
+S125,"A Systematic Review of Generative AI on Game Character Creation: Applications, Challenges, and Future Trends",https://doi.org/10.1109/tg.2025.3564869,doi
+S126,Using Generative Adversarial Networks to Create Graphical User Interfaces for Video Games,https://doi.org/10.1145/3462244.3481273,doi
