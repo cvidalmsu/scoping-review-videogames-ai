@@ -60,3 +60,17 @@ The initial search targeted 2020–2024. The authors confirm April 2026 as the c
 | data/README_busquedas.md | Scope of the search documentation and manual update |
 
 The Scopus form includes 2025 in its year limits. The other forms do not show year filters. Original exports and complete execution logs by database are unavailable. The workbooks do not establish that each form was rerun unchanged in the manual update. The aggregate workbook overlaps the database-labelled workbooks. Workbook rows are not query hit counts, and file properties do not establish execution dates. The historical PRISMA counts and the 119-publication corpus are unchanged.
+
+## Eligibility of secondary syntheses and denominators
+
+Secondary syntheses and taxonomies are eligible when they explicitly cover AI-assisted video-game development methods or workflows and relevant applications. Their summaries of prior experiments do not count as original validation. The current assessment applies the scope and content criteria to all publication types. Individual historical screening decisions by type are unavailable.
+
+The full descriptive corpus has 119 publications. It comprises 105 primary or conceptual contributions, 11 pure secondary syntheses, two mixed contributions and one contextual agenda. Excluding only the 11 pure syntheses gives 108. C4 occurs in 13 publications, including the two mixed contributions. V1–V4 counts remain 41, 74, 11 and 45 in both denominators. Q3 and total-score categories use 107 applicable records, with 12 Q3 values marked NA.
+
+| File | Contents |
+|---|---|
+| data/resumen_denominadores.csv | Type-specific counts, validation codes and Q3 applicability |
+| data/verificar_denominadores.py | Reproduces the denominator summary from corpus.csv |
+| data/README_denominadores.md | Eligibility rationale, scope and limitations |
+
+The underlying studies cited in reviews were not deduplicated or pooled. Archive groups, publication-year groups and conditional cross-tabulations retain their own denominators.
