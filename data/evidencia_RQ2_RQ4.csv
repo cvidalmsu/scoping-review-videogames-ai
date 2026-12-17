@@ -2,25 +2,26 @@ study_id,indicator,evidence_basis,source_url
 S008,P1_engine,Unity learning agents and a neural surrogate estimate skill-dependent win probabilities; the paper links its own implementation.,https://doi.org/10.5220/0010914200003116
 S009,P1_engine,Evolutionary Unity biome editor; double-blind evaluation with 28 game developers compares standard and reversed fitness-function assistance; own repository is identified.,https://doi.org/10.3390/app13148070
 S023,P1_engine,Unity ML-Agents/PPO generation produces dungeons and is assessed against manually produced content through technical and player-oriented evaluation.,https://doi.org/10.1109/sbgames51465.2020.00022
-S037,P1_engine,"Targeted extraction, PDF pp. 2–3, 5–6: Unity package for level editing.",https://doi.org/10.1609/aiide.v19i1.27535
-S037,P2_modular,"Targeted extraction, PDF pp. 2–3: modular architecture with level-building modules.",https://doi.org/10.1609/aiide.v19i1.27535
-S037,P4_industry_input,"Targeted extraction, PDF pp. 2–3: tool developed with four independent studios.",https://doi.org/10.1609/aiide.v19i1.27535
-S037,O1_human_task_time,"Targeted extraction, PDF pp. 5–6, Table 2: task completion and time for nine participants.",https://doi.org/10.1609/aiide.v19i1.27535
-S037,O3_perceived_time_saving,"Targeted extraction, PDF pp. 5–6: participants perceived improved development efficiency; no controlled time-saving estimate.",https://doi.org/10.1609/aiide.v19i1.27535
+S037,P1_engine,"Full text, PDF pp. 2–3 and 5–6: Unity package for level editing.",https://doi.org/10.1609/aiide.v19i1.27535
+S037,P2_modular,"Full text, PDF pp. 2–3: explicitly modular, extensible software architecture.",https://doi.org/10.1609/aiide.v19i1.27535
+S037,P4_industry_input,"Full text, PDF pp. 2–3: developed with four independent studios.",https://doi.org/10.1609/aiide.v19i1.27535
+S037,O1_human_task_time,"Full text, PDF pp. 5–6, Table 2: nine participants, task completion and time; no controlled time saving.",https://doi.org/10.1609/aiide.v19i1.27535
+S037,O3_perceived_time_saving,"Full text, PDF pp. 5–6: participant comments describe perceived time savings.",https://doi.org/10.1609/aiide.v19i1.27535
 S041,P1_engine,MyRoom is a Unity scene-authoring plugin explicitly intended for game developers and interior designers. A campus project demonstrates integration; the study does not establish a commercial game deployment.,https://doi.org/10.1109/cog57401.2023.10333189
-S042,O2_compute_time_resource,"Unity prefab families are analyzed through phylogenetic inference; four game projects have reported size and execution-time data, and own source/video are available.",https://doi.org/10.1145/3646548.3676604
+S042,P1_engine,The university record reproduces the authors’ abstract identifying a Unity plugin for phylogenetic analysis of game content.,https://doi.org/10.1145/3646548.3676604
 S047,P3_test_automation,"EvoMBT generates tests from EFSM models; five search algorithms, three models, coverage and fault detection are assessed; artifacts are explicitly public.",https://doi.org/10.1007/978-3-030-88106-1_5
 S049,P1_engine,Recipe-based synthesis and interactive evolution in Unity are tested with five experts; own Squeezer implementation is linked.,https://doi.org/10.1145/3472538.3472575
 S064,P1_engine,V4Design provides Unity tools for game designers and architects; an eight-participant game-design workshop evaluated the Unity plugin. Results are reported for the combined workshops.,https://doi.org/10.1109/jsyst.2022.3217655
+S065,P1_engine,The recorded conference rationale identifies Unreal/MetaHuman. The author’s related thesis explicitly describes the Unreal plugin; the conference full text was not re-extracted.,https://doi.org/10.1109/ccet66260.2025.11199531
 S072,P1_engine,"Unity minimum viable prototype supports adaptive NPC personality/dialogue, with in-game tracking and post-game surveys.",https://doi.org/10.1109/icvars66454.2025.11198669
 S076,P1_engine,Unity ML-Agents implementation and learning curves illustrate NPC adaptation; reporting is insufficient for a distinct baseline or participant-evaluation claim.,https://doi.org/10.1109/autocom64127.2025.10956320
 S081,P3_test_automation,"Iterative LLM generation uses compiler feedback and BFS playtesting; LLM variants, context lengths and compile/solution rates are compared.",https://doi.org/10.1109/cog64752.2025.11114269
-S090,O2_compute_time_resource,"Targeted extraction, PDF pp. 5–8: generation runtimes compared across algorithms.",https://doi.org/10.1109/tg.2024.3368017
-S092,P4_industry_input,Industry collaboration uses individual sequence mining and expert interpretation to validate and discover tactics in a commercially available tower-defence game.,https://doi.org/10.1016/j.entcom.2025.100963
+S090,O2_compute_time_resource,"Full text, PDF pp. 5–8: generation runtimes compared across algorithms and puzzle settings.",https://doi.org/10.1109/tg.2024.3368017
+S092,P4_industry_input,"Matching-title and DOI full-text copy, PDF pp. 3, 7–9: domain experts inform analysis and interpretation. Copy differs from the archived hash.",https://doi.org/10.1016/j.entcom.2025.100963
 S093,P1_engine,Unity implementation compares trained agents with behavior-tree AI and includes player feedback; integration details and learning settings are reported.,https://doi.org/10.1016/j.entcom.2025.101007
 S096,P1_engine,"Unity dual-camera perception combines visibility rules and gradual detection, with tests against traditional methods and processor-load measurements.",https://doi.org/10.3103/s0005105525700931
-S096,O2_compute_time_resource,"Unity dual-camera perception combines visibility rules and gradual detection, with tests against traditional methods and processor-load measurements.",https://doi.org/10.3103/s0005105525700931
-S100,P1_engine,"Targeted extraction, PDF pp. 1–3: planning-based test generation integrated with Unity and Unreal.",https://doi.org/10.24963/ijcai.2025/1250
-S100,P3_test_automation,"Targeted extraction, PDF pp. 1–3: automated regression-test generation and demonstration.",https://doi.org/10.24963/ijcai.2025/1250
-S100,O4_proposed_scripting_saving,"Targeted extraction, PDF pp. 1–3: reduced scripting workload is a motivation; no timed control.",https://doi.org/10.24963/ijcai.2025/1250
+S096,O2_compute_time_resource,The source reports CPU load and describes profiling. The published article is available at the supplementary source link.,https://doi.org/10.3103/s0005105525700931
+S100,P1_engine,"Full text, PDF pp. 1–3: implementation supports Unity and Unreal editors.",https://doi.org/10.24963/ijcai.2025/1250
+S100,P3_test_automation,"Full text, PDF pp. 1–3: planning-based automated regression-test generation.",https://doi.org/10.24963/ijcai.2025/1250
+S100,O4_proposed_scripting_saving,"Full text, PDF pp. 1–3: reduced scripting effort is a motivation; no timed control is reported.",https://doi.org/10.24963/ijcai.2025/1250
 S108,P1_engine,"Unreal assistant decomposes prompts into code and asset-generation tasks; user study documents interaction, successful output and failure/latency limitations.",https://doi.org/10.1145/3706598.3714233
